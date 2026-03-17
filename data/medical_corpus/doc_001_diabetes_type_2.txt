@@ -1,0 +1,15 @@
+Titre: Diabetes Type 2
+Source: MedlinePlus – Diabetes Type 2
+URL: https://medlineplus.gov/diabetestype2.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont des symptômes fréquents du diabète de type 2 ?
+  Réponse de référence: Une soif accrue, des mictions fréquentes, une fatigue, une vision floue et parfois des picotements dans les mains ou les pieds.
+- Question de référence: Comment évoluent souvent les symptômes du diabète de type 2 ?
+  Réponse de référence: Ils apparaissent souvent lentement sur plusieurs années et peuvent être très discrets au début.
+
+Mots-clés
+comment, diabetes, diabète, fréquents, quels, sont, souvent, symptômes, type, évoluent

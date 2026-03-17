@@ -1,0 +1,13 @@
+Titre: Metformin first-line treatment review
+Source: PubMed – Metformin first-line treatment review
+URL: https://pubmed.ncbi.nlm.nih.gov/33489086/
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quel traitement oral est classiquement considéré comme traitement de première intention du diabète de type 2 dans la littérature médicale ?
+  Réponse de référence: La metformine est classiquement utilisée comme traitement oral de première intention du diabète de type 2.
+
+Mots-clés
+classiquement, comme, considéré, dans, diabète, first-line, intention, littérature, metformin, médicale, oral, première, quel, review, traitement, treatment, type

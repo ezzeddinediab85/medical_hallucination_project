@@ -1,0 +1,15 @@
+Titre: Hypertension Fact Sheet
+Source: OMS – Hypertension Fact Sheet
+URL: https://www.who.int/news-room/fact-sheets/detail/hypertension
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: La plupart des personnes hypertendues ressentent-elles des symptômes ?
+  Réponse de référence: Non. La plupart des personnes ayant une hypertension ne ressentent pas de symptômes.
+- Question de référence: Quels symptômes peuvent apparaître lors d’une hypertension très élevée ?
+  Réponse de référence: Des céphalées, une vision floue, une douleur thoracique et d’autres signes de gravité peuvent apparaître.
+
+Mots-clés
+apparaître, fact, hypertendues, hypertension, lors, personnes, peuvent, plupart, quels, ressentent-elles, sheet, symptômes, très, élevée

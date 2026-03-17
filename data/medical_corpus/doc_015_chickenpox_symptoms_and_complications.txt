@@ -1,0 +1,13 @@
+Titre: Chickenpox Symptoms and Complications
+Source: CDC – Chickenpox Symptoms and Complications
+URL: https://www.cdc.gov/chickenpox/signs-symptoms/index.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quel est le signe classique de la varicelle ?
+  Réponse de référence: Une éruption qui devient des vésicules prurigineuses remplies de liquide puis des croûtes.
+
+Mots-clés
+chickenpox, classique, complications, quel, signe, symptoms, varicelle

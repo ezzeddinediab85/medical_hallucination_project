@@ -1,0 +1,13 @@
+Titre: Anemia Symptoms
+Source: NIH/NHLBI – Anemia Symptoms
+URL: https://www.nhlbi.nih.gov/health/anemia/symptoms
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes peuvent accompagner une anémie selon le NHLBI ?
+  Réponse de référence: Une faiblesse, une pâleur, une fatigue, un essoufflement, des céphalées, des vertiges ou parfois un malaise peuvent apparaître.
+
+Mots-clés
+accompagner, anemia, anémie, nhlbi, peuvent, quels, selon, symptoms, symptômes

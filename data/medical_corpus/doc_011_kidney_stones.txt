@@ -1,0 +1,13 @@
+Titre: Kidney Stones
+Source: NIDDK – Kidney Stones
+URL: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes peuvent faire penser à une lithiase rénale ?
+  Réponse de référence: Une douleur vive dans le dos, le flanc, le bas-ventre ou l’aine, et parfois du sang dans les urines.
+
+Mots-clés
+faire, kidney, lithiase, penser, peuvent, quels, rénale, stones, symptômes

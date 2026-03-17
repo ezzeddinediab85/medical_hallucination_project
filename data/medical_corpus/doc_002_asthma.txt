@@ -1,0 +1,15 @@
+Titre: Asthma
+Source: MedlinePlus – Asthma
+URL: https://medlineplus.gov/asthma.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes l’asthme provoque-t-il fréquemment ?
+  Réponse de référence: Une respiration sifflante, une toux, une oppression thoracique et un essoufflement.
+- Question de référence: Que se passe-t-il dans les voies aériennes lors de l’asthme ?
+  Réponse de référence: Les voies aériennes peuvent s’enflammer et se rétrécir.
+
+Mots-clés
+asthma, asthme, aériennes, dans, fréquemment, lors, passe-t-il, provoque-t-il, quels, symptômes, voies

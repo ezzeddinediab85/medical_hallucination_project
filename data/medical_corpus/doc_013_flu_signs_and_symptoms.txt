@@ -1,0 +1,15 @@
+Titre: Flu Signs and Symptoms
+Source: CDC – Flu Signs and Symptoms
+URL: https://www.cdc.gov/flu/signs-symptoms/index.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont des symptômes fréquents de la grippe ?
+  Réponse de référence: Une fièvre ou des frissons, une toux, un mal de gorge, un nez qui coule ou bouché, des douleurs musculaires, des maux de tête et une fatigue.
+- Question de référence: Les symptômes de la grippe apparaissent-ils brutalement ou progressivement ?
+  Réponse de référence: Ils apparaissent généralement brutalement.
+
+Mots-clés
+apparaissent-ils, brutalement, fréquents, grippe, progressivement, quels, signs, sont, symptoms, symptômes

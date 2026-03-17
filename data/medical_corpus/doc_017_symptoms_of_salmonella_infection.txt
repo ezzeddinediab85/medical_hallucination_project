@@ -1,0 +1,13 @@
+Titre: Symptoms of Salmonella Infection
+Source: CDC – Symptoms of Salmonella Infection
+URL: https://www.cdc.gov/salmonella/signs-symptoms/index.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont des symptômes fréquents d’une infection à Salmonella ?
+  Réponse de référence: Une diarrhée aqueuse parfois avec sang ou mucus, des crampes abdominales, ainsi que parfois des nausées, vomissements ou céphalées.
+
+Mots-clés
+fréquents, infection, quels, salmonella, sont, symptoms, symptômes

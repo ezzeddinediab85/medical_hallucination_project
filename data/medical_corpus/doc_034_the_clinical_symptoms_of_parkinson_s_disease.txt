@@ -1,0 +1,13 @@
+Titre: The clinical symptoms of Parkinson's disease
+Source: PubMed – The clinical symptoms of Parkinson's disease
+URL: https://pubmed.ncbi.nlm.nih.gov/27401947/
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels signes moteurs sont caractéristiques de la maladie de Parkinson ?
+  Réponse de référence: Une bradykinésie, un tremblement de repos, une rigidité et des troubles de la marche ou de l’équilibre sont caractéristiques.
+
+Mots-clés
+caractéristiques, clinical, disease, maladie, moteurs, parkinson, parkinson's, quels, signes, sont, symptoms

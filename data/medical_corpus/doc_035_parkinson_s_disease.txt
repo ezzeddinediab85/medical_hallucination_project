@@ -1,0 +1,13 @@
+Titre: Parkinson's disease
+Source: PubMed – Parkinson's disease
+URL: https://pubmed.ncbi.nlm.nih.gov/33848468/
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quel signe est central dans les critères cliniques de la maladie de Parkinson moderne ?
+  Réponse de référence: La bradykinésie, associée à un tremblement de repos, une rigidité ou les deux, est centrale dans les critères cliniques.
+
+Mots-clés
+central, cliniques, critères, dans, disease, maladie, moderne, parkinson, parkinson's, quel, signe

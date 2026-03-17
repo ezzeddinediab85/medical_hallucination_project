@@ -1,0 +1,13 @@
+Titre: About Norovirus
+Source: CDC – About Norovirus
+URL: https://www.cdc.gov/norovirus/about/index.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont les symptômes les plus fréquents du norovirus ?
+  Réponse de référence: Une diarrhée, des vomissements, des nausées et des douleurs abdominales.
+
+Mots-clés
+about, fréquents, norovirus, plus, quels, sont, symptômes

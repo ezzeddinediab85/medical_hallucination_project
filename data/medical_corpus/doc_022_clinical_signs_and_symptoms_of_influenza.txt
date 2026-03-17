@@ -1,0 +1,13 @@
+Titre: Clinical Signs and Symptoms of Influenza
+Source: CDC – Clinical Signs and Symptoms of Influenza
+URL: https://www.cdc.gov/flu/hcp/clinical-signs/index.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Comment se manifeste souvent une grippe non compliquée chez l’adulte ?
+  Réponse de référence: Par un début brutal avec fièvre, frissons, myalgies, céphalées, malaise, toux sèche, mal de gorge et rhinite.
+
+Mots-clés
+adulte, chez, clinical, comment, compliquée, grippe, influenza, manifeste, signs, souvent, symptoms

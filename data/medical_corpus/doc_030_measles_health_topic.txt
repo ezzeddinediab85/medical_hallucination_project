@@ -1,0 +1,13 @@
+Titre: Measles Health Topic
+Source: OMS – Measles Health Topic
+URL: https://www.who.int/health-topics/measles
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes initiaux de la rougeole peuvent apparaître avant l’éruption selon l’OMS ?
+  Réponse de référence: Une forte fièvre, un nez qui coule, des yeux rouges et de petites taches blanches à l’intérieur de la bouche peuvent apparaître avant l’éruption.
+
+Mots-clés
+apparaître, avant, health, initiaux, measles, peuvent, quels, rougeole, selon, symptômes, topic, éruption

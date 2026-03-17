@@ -1,0 +1,13 @@
+Titre: Heart Failure Symptoms
+Source: NHLBI/NIH – Heart Failure Symptoms
+URL: https://www.nhlbi.nih.gov/health/heart-failure/symptoms
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes sont fréquents dans l’insuffisance cardiaque ?
+  Réponse de référence: Un essoufflement, une fatigue et une rétention de liquide avec œdèmes sont fréquents.
+
+Mots-clés
+cardiaque, dans, failure, fréquents, heart, insuffisance, quels, sont, symptoms, symptômes

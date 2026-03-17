@@ -1,0 +1,13 @@
+Titre: Appendicitis
+Source: NIDDK – Appendicitis
+URL: https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont les symptômes fréquents d’une appendicite ?
+  Réponse de référence: Une douleur abdominale, une perte d’appétit, des nausées ou vomissements, de la fièvre et parfois une distension abdominale.
+
+Mots-clés
+appendicite, appendicitis, fréquents, quels, sont, symptômes

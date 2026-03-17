@@ -1,0 +1,13 @@
+Titre: Hypothyroidism
+Source: MedlinePlus – Hypothyroidism
+URL: https://medlineplus.gov/hypothyroidism.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont des symptômes fréquents de l’hypothyroïdie ?
+  Réponse de référence: Une fatigue, une prise de poids, une sensibilité au froid, une constipation, une peau sèche et un ralentissement du rythme cardiaque.
+
+Mots-clés
+fréquents, hypothyroidism, hypothyroïdie, quels, sont, symptômes

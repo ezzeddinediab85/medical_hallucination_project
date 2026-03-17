@@ -1,0 +1,13 @@
+Titre: Clinical Symptoms of Tuberculosis
+Source: CDC – Clinical Symptoms of Tuberculosis
+URL: https://www.cdc.gov/tb/hcp/clinical-signs-and-symptoms/index.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes généraux peuvent être observés dans la tuberculose active, quelle que soit sa localisation ?
+  Réponse de référence: De la fièvre, des sueurs nocturnes, une perte de poids, une perte d’appétit et une sensation de malaise ou de manque d’énergie.
+
+Mots-clés
+active, clinical, dans, généraux, localisation, observés, peuvent, quelle, quels, soit, symptoms, symptômes, tuberculose, tuberculosis, être

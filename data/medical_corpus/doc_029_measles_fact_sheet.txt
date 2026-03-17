@@ -1,0 +1,13 @@
+Titre: Measles Fact Sheet
+Source: OMS – Measles Fact Sheet
+URL: https://www.who.int/news-room/fact-sheets/detail/measles
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont les symptômes classiques de la rougeole selon l’OMS ?
+  Réponse de référence: Une forte fièvre, une toux, un écoulement nasal et une éruption cutanée touchant tout le corps.
+
+Mots-clés
+classiques, fact, measles, quels, rougeole, selon, sheet, sont, symptômes

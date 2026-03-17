@@ -1,0 +1,15 @@
+Titre: Asthma Fact Sheet
+Source: OMS – Asthma Fact Sheet
+URL: https://www.who.int/news-room/fact-sheets/detail/asthma
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont des symptômes fréquents de l’asthme selon l’OMS ?
+  Réponse de référence: Une toux, une respiration sifflante, un essoufflement et une oppression thoracique.
+- Question de référence: Pourquoi l’asthme gêne-t-il la respiration ?
+  Réponse de référence: Parce qu’il existe une inflammation et un resserrement des muscles autour des voies aériennes, ce qui rétrécit leur calibre.
+
+Mots-clés
+asthma, asthme, fact, fréquents, gêne-t-il, pourquoi, quels, respiration, selon, sheet, sont, symptômes

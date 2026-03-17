@@ -1,0 +1,15 @@
+Titre: How to Prevent High Blood Pressure
+Source: MedlinePlus – How to Prevent High Blood Pressure
+URL: https://medlineplus.gov/howtopreventhighbloodpressure.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: L’hypertension artérielle donne-t-elle toujours des symptômes ?
+  Réponse de référence: Non. Elle n’entraîne souvent aucun symptôme, d’où l’importance de mesurer régulièrement la tension artérielle.
+- Question de référence: Comment l’hypertension est-elle généralement diagnostiquée ?
+  Réponse de référence: Par des mesures régulières de la pression artérielle, avec au moins deux lectures ou plus lors de rendez-vous séparés selon l’évaluation clinique.
+
+Mots-clés
+artérielle, blood, comment, diagnostiquée, donne-t-elle, est-elle, généralement, high, hypertension, pressure, prevent, symptômes, toujours

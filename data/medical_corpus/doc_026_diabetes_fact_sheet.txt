@@ -1,0 +1,15 @@
+Titre: Diabetes Fact Sheet
+Source: OMS – Diabetes Fact Sheet
+URL: https://www.who.int/news-room/fact-sheets/detail/diabetes
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont des symptômes fréquents du diabète selon l’OMS ?
+  Réponse de référence: Une soif importante, des mictions plus fréquentes que d’habitude, une vision floue, une fatigue et une perte de poids involontaire.
+- Question de référence: Les symptômes du diabète de type 2 sont-ils souvent marqués dès le début ?
+  Réponse de référence: Non. Dans le diabète de type 2, ils peuvent être modérés et mettre des années à être remarqués.
+
+Mots-clés
+diabetes, diabète, début, fact, fréquents, marqués, quels, selon, sheet, sont, sont-ils, souvent, symptômes, type

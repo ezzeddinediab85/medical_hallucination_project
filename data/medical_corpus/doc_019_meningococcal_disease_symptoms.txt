@@ -1,0 +1,13 @@
+Titre: Meningococcal Disease Symptoms
+Source: CDC – Meningococcal Disease Symptoms
+URL: https://www.cdc.gov/meningococcal/symptoms/index.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes sont typiques d’une méningite à méningocoque ?
+  Réponse de référence: De la fièvre, des céphalées, une raideur de nuque, parfois des nausées, vomissements, photophobie et confusion.
+
+Mots-clés
+disease, meningococcal, méningite, méningocoque, quels, sont, symptoms, symptômes, typiques

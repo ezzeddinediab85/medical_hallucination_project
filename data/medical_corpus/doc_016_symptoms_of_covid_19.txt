@@ -1,0 +1,13 @@
+Titre: Symptoms of COVID-19
+Source: CDC – Symptoms of COVID-19
+URL: https://www.cdc.gov/covid/signs-symptoms/index.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont des symptômes possibles de la COVID-19 ?
+  Réponse de référence: Une fièvre ou des frissons, une toux, un essoufflement, un mal de gorge, une congestion nasale, une perte récente du goût ou de l’odorat, une fatigue et des courbatures.
+
+Mots-clés
+covid-19, possibles, quels, sont, symptoms, symptômes

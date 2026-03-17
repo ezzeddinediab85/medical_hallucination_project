@@ -1,0 +1,13 @@
+Titre: Pneumonia
+Source: MedlinePlus – Pneumonia
+URL: https://medlineplus.gov/pneumonia.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont des symptômes fréquents de la pneumonie ?
+  Réponse de référence: De la fièvre, des frissons, une toux souvent avec expectoration, un essoufflement et une douleur thoracique à la respiration ou à la toux.
+
+Mots-clés
+fréquents, pneumonia, pneumonie, quels, sont, symptômes

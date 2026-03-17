@@ -1,0 +1,13 @@
+Titre: Norovirus Yellow Book
+Source: CDC – Norovirus Yellow Book
+URL: https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/norovirus.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Après combien de temps apparaissent généralement les symptômes du norovirus après l’exposition ?
+  Réponse de référence: En général entre 12 et 48 heures après l’exposition.
+
+Mots-clés
+apparaissent, après, book, combien, exposition, généralement, norovirus, symptômes, temps, yellow

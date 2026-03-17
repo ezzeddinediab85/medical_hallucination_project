@@ -1,0 +1,13 @@
+Titre: Thyroid Diseases
+Source: MedlinePlus – Thyroid Diseases
+URL: https://medlineplus.gov/thyroiddiseases.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quel est le rôle principal des hormones thyroïdiennes ?
+  Réponse de référence: Elles régulent la manière dont le corps utilise l’énergie et influencent notamment la respiration, le rythme cardiaque, le poids, la digestion et l’humeur.
+
+Mots-clés
+diseases, hormones, principal, quel, rôle, thyroid, thyroïdiennes

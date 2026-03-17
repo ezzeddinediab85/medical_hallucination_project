@@ -1,0 +1,13 @@
+Titre: About Chickenpox
+Source: CDC – About Chickenpox
+URL: https://www.cdc.gov/chickenpox/about/index.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quel signe cutané est caractéristique de la varicelle ?
+  Réponse de référence: Une éruption vésiculeuse prurigineuse qui finit par croûter.
+
+Mots-clés
+about, caractéristique, chickenpox, cutané, quel, signe, varicelle

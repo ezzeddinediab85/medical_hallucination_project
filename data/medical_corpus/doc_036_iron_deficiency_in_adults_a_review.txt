@@ -1,0 +1,13 @@
+Titre: Iron Deficiency in Adults: A Review
+Source: PubMed – Iron Deficiency in Adults: A Review
+URL: https://pubmed.ncbi.nlm.nih.gov/40159291/
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes sont fréquents dans la carence martiale ou l’anémie ferriprive chez l’adulte ?
+  Réponse de référence: Une fatigue, une baisse de tolérance à l’effort et parfois des difficultés de concentration sont fréquentes.
+
+Mots-clés
+adulte, adults, anémie, carence, chez, dans, deficiency, ferriprive, fréquents, iron, martiale, quels, review, sont, symptômes

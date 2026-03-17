@@ -1,0 +1,13 @@
+Titre: Migraine
+Source: NINDS/NIH – Migraine
+URL: https://www.ninds.nih.gov/health-information/disorders/migraine
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes peuvent accompagner une migraine ?
+  Réponse de référence: Une douleur pulsatile souvent unilatérale, des nausées ou vomissements et une sensibilité accrue à la lumière ou au son peuvent accompagner la migraine.
+
+Mots-clés
+accompagner, migraine, peuvent, quels, symptômes

@@ -1,0 +1,13 @@
+Titre: High Blood Pressure
+Source: MedlinePlus – High Blood Pressure
+URL: https://medlineplus.gov/highbloodpressure.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Pourquoi l’hypertension artérielle est-elle préoccupante ?
+  Réponse de référence: Parce qu’une pression artérielle élevée à long terme augmente le risque d’infarctus, d’AVC, d’insuffisance cardiaque et d’insuffisance rénale.
+
+Mots-clés
+artérielle, blood, est-elle, high, hypertension, pourquoi, pressure, préoccupante

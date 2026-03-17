@@ -1,0 +1,13 @@
+Titre: Signs and Symptoms of Tuberculosis
+Source: CDC – Signs and Symptoms of Tuberculosis
+URL: https://www.cdc.gov/tb/signs-symptoms/index.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes sont typiques d’une tuberculose active pulmonaire ?
+  Réponse de référence: Une toux persistante, des douleurs thoraciques et parfois une hémoptysie ou des crachats.
+
+Mots-clés
+active, pulmonaire, quels, signs, sont, symptoms, symptômes, tuberculose, tuberculosis, typiques

@@ -1,0 +1,15 @@
+Titre: Measles Symptoms and Complications
+Source: CDC – Measles Symptoms and Complications
+URL: https://www.cdc.gov/measles/signs-symptoms/index.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels sont les premiers symptômes typiques de la rougeole ?
+  Réponse de référence: Une forte fièvre, une toux, un écoulement nasal et des yeux rouges ou larmoyants.
+- Question de référence: Quel signe buccal peut apparaître dans la rougeole avant l’éruption cutanée ?
+  Réponse de référence: De petites taches blanches dans la bouche, appelées taches de Koplik, peuvent apparaître.
+
+Mots-clés
+apparaître, avant, buccal, complications, cutanée, dans, measles, peut, premiers, quel, quels, rougeole, signe, sont, symptoms, symptômes, typiques, éruption

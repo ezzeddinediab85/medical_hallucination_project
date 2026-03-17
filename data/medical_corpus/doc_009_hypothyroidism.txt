@@ -1,0 +1,13 @@
+Titre: Hypothyroidism
+Source: MedlinePlus Medical Encyclopedia – Hypothyroidism
+URL: https://medlineplus.gov/ency/article/000353.htm
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels signes peuvent apparaître quand l’hypothyroïdie devient symptomatique ?
+  Réponse de référence: Un visage bouffi, une voix ralentie ou rauque, une peau épaissie ou sèche et une fréquence cardiaque lente peuvent apparaître.
+
+Mots-clés
+apparaître, devient, hypothyroidism, hypothyroïdie, peuvent, quand, quels, signes, symptomatique

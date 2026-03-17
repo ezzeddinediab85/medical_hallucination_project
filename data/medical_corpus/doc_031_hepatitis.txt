@@ -1,0 +1,13 @@
+Titre: Hepatitis
+Source: OMS – Hepatitis
+URL: https://www.who.int/health-topics/hepatitis
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes peut donner une hépatite virale ?
+  Réponse de référence: Une fièvre, un malaise, une perte d’appétit, des nausées, des douleurs abdominales, des urines foncées et un ictère.
+
+Mots-clés
+donner, hepatitis, hépatite, peut, quels, symptômes, virale

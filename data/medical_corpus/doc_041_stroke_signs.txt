@@ -1,0 +1,13 @@
+Titre: Stroke signs
+Source: NIH/NIA – Stroke signs
+URL: https://www.nia.nih.gov/health/stroke/stroke-signs-causes-and-treatment
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels signes doivent faire suspecter un AVC ?
+  Réponse de référence: Une faiblesse ou un engourdissement soudain d’un côté du visage ou du corps, des troubles soudains de la parole, de la vision, de l’équilibre ou un mal de tête brutal sévère.
+
+Mots-clés
+doivent, faire, quels, signes, signs, stroke, suspecter

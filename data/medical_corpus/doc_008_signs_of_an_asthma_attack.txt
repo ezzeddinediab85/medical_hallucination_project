@@ -1,0 +1,13 @@
+Titre: Signs of an asthma attack
+Source: MedlinePlus – Signs of an asthma attack
+URL: https://medlineplus.gov/ency/patientinstructions/000062.htm
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes peuvent évoquer une crise d’asthme ?
+  Réponse de référence: Une toux, une respiration sifflante, une sensation de manque d’air et des difficultés respiratoires qui s’aggravent.
+
+Mots-clés
+asthma, asthme, attack, crise, peuvent, quels, signs, symptômes, évoquer

@@ -1,0 +1,13 @@
+Titre: Hypothyroidism: Diagnosis and Treatment
+Source: PubMed – Hypothyroidism: Diagnosis and Treatment
+URL: https://pubmed.ncbi.nlm.nih.gov/33983002/
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quel est le traitement de première ligne de l’hypothyroïdie selon la littérature clinique ?
+  Réponse de référence: Le traitement de première ligne est la substitution hormonale par lévothyroxine.
+
+Mots-clés
+clinique, diagnosis, hypothyroidism, hypothyroïdie, ligne, littérature, première, quel, selon, traitement, treatment

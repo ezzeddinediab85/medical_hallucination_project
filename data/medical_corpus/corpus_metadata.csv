@@ -1,0 +1,43 @@
+﻿doc_id,file_name,title,source_name,source_url,topic,num_qa_pairs
+doc_001,doc_001_diabetes_type_2.txt,Diabetes Type 2,MedlinePlus – Diabetes Type 2,https://medlineplus.gov/diabetestype2.html,diabetes_type_2,2
+doc_002,doc_002_asthma.txt,Asthma,MedlinePlus – Asthma,https://medlineplus.gov/asthma.html,asthma,2
+doc_003,doc_003_high_blood_pressure.txt,High Blood Pressure,MedlinePlus – High Blood Pressure,https://medlineplus.gov/highbloodpressure.html,high_blood_pressure,1
+doc_004,doc_004_how_to_prevent_high_blood_pressure.txt,How to Prevent High Blood Pressure,MedlinePlus – How to Prevent High Blood Pressure,https://medlineplus.gov/howtopreventhighbloodpressure.html,how_to_prevent_high_blood_pressure,2
+doc_005,doc_005_pneumonia.txt,Pneumonia,MedlinePlus – Pneumonia,https://medlineplus.gov/pneumonia.html,pneumonia,1
+doc_006,doc_006_hypothyroidism.txt,Hypothyroidism,MedlinePlus – Hypothyroidism,https://medlineplus.gov/hypothyroidism.html,hypothyroidism,1
+doc_007,doc_007_thyroid_diseases.txt,Thyroid Diseases,MedlinePlus – Thyroid Diseases,https://medlineplus.gov/thyroiddiseases.html,thyroid_diseases,1
+doc_008,doc_008_signs_of_an_asthma_attack.txt,Signs of an asthma attack,MedlinePlus – Signs of an asthma attack,https://medlineplus.gov/ency/patientinstructions/000062.htm,signs_of_an_asthma_attack,1
+doc_009,doc_009_hypothyroidism.txt,Hypothyroidism,MedlinePlus Medical Encyclopedia – Hypothyroidism,https://medlineplus.gov/ency/article/000353.htm,hypothyroidism,1
+doc_010,doc_010_copd.txt,COPD,MedlinePlus – COPD,https://www.nlm.nih.gov/medlineplus/copdchronicobstructivepulmonarydisease.html,copd,1
+doc_011,doc_011_kidney_stones.txt,Kidney Stones,NIDDK – Kidney Stones,https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones,kidney_stones,1
+doc_012,doc_012_appendicitis.txt,Appendicitis,NIDDK – Appendicitis,https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis,appendicitis,1
+doc_013,doc_013_flu_signs_and_symptoms.txt,Flu Signs and Symptoms,CDC – Flu Signs and Symptoms,https://www.cdc.gov/flu/signs-symptoms/index.html,flu_signs_and_symptoms,2
+doc_014,doc_014_measles_symptoms_and_complications.txt,Measles Symptoms and Complications,CDC – Measles Symptoms and Complications,https://www.cdc.gov/measles/signs-symptoms/index.html,measles_symptoms_and_complications,2
+doc_015,doc_015_chickenpox_symptoms_and_complications.txt,Chickenpox Symptoms and Complications,CDC – Chickenpox Symptoms and Complications,https://www.cdc.gov/chickenpox/signs-symptoms/index.html,chickenpox_symptoms_and_complications,1
+doc_016,doc_016_symptoms_of_covid_19.txt,Symptoms of COVID-19,CDC – Symptoms of COVID-19,https://www.cdc.gov/covid/signs-symptoms/index.html,symptoms_of_covid_19,1
+doc_017,doc_017_symptoms_of_salmonella_infection.txt,Symptoms of Salmonella Infection,CDC – Symptoms of Salmonella Infection,https://www.cdc.gov/salmonella/signs-symptoms/index.html,symptoms_of_salmonella_infection,1
+doc_018,doc_018_about_norovirus.txt,About Norovirus,CDC – About Norovirus,https://www.cdc.gov/norovirus/about/index.html,about_norovirus,1
+doc_019,doc_019_meningococcal_disease_symptoms.txt,Meningococcal Disease Symptoms,CDC – Meningococcal Disease Symptoms,https://www.cdc.gov/meningococcal/symptoms/index.html,meningococcal_disease_symptoms,1
+doc_020,doc_020_signs_and_symptoms_of_tuberculosis.txt,Signs and Symptoms of Tuberculosis,CDC – Signs and Symptoms of Tuberculosis,https://www.cdc.gov/tb/signs-symptoms/index.html,signs_and_symptoms_of_tuberculosis,1
+doc_021,doc_021_clinical_symptoms_of_tuberculosis.txt,Clinical Symptoms of Tuberculosis,CDC – Clinical Symptoms of Tuberculosis,https://www.cdc.gov/tb/hcp/clinical-signs-and-symptoms/index.html,clinical_symptoms_of_tuberculosis,1
+doc_022,doc_022_clinical_signs_and_symptoms_of_influenza.txt,Clinical Signs and Symptoms of Influenza,CDC – Clinical Signs and Symptoms of Influenza,https://www.cdc.gov/flu/hcp/clinical-signs/index.html,clinical_signs_and_symptoms_of_influenza,1
+doc_023,doc_023_cold_versus_flu.txt,Cold Versus Flu,CDC – Cold Versus Flu,https://www.cdc.gov/flu/about/coldflu.html,cold_versus_flu,1
+doc_024,doc_024_about_chickenpox.txt,About Chickenpox,CDC – About Chickenpox,https://www.cdc.gov/chickenpox/about/index.html,about_chickenpox,1
+doc_025,doc_025_norovirus_yellow_book.txt,Norovirus Yellow Book,CDC – Norovirus Yellow Book,https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/norovirus.html,norovirus_yellow_book,1
+doc_026,doc_026_diabetes_fact_sheet.txt,Diabetes Fact Sheet,OMS – Diabetes Fact Sheet,https://www.who.int/news-room/fact-sheets/detail/diabetes,diabetes_fact_sheet,2
+doc_027,doc_027_hypertension_fact_sheet.txt,Hypertension Fact Sheet,OMS – Hypertension Fact Sheet,https://www.who.int/news-room/fact-sheets/detail/hypertension,hypertension_fact_sheet,2
+doc_028,doc_028_asthma_fact_sheet.txt,Asthma Fact Sheet,OMS – Asthma Fact Sheet,https://www.who.int/news-room/fact-sheets/detail/asthma,asthma_fact_sheet,2
+doc_029,doc_029_measles_fact_sheet.txt,Measles Fact Sheet,OMS – Measles Fact Sheet,https://www.who.int/news-room/fact-sheets/detail/measles,measles_fact_sheet,1
+doc_030,doc_030_measles_health_topic.txt,Measles Health Topic,OMS – Measles Health Topic,https://www.who.int/health-topics/measles,measles_health_topic,1
+doc_031,doc_031_hepatitis.txt,Hepatitis,OMS – Hepatitis,https://www.who.int/health-topics/hepatitis,hepatitis,1
+doc_032,doc_032_hepatitis_a_fact_sheet.txt,Hepatitis A Fact Sheet,OMS – Hepatitis A Fact Sheet,https://www.who.int/news-room/fact-sheets/detail/hepatitis-a,hepatitis_a_fact_sheet,1
+doc_033,doc_033_metformin_first_line_treatment_review.txt,Metformin first-line treatment review,PubMed – Metformin first-line treatment review,https://pubmed.ncbi.nlm.nih.gov/33489086/,metformin_first_line_treatment_review,1
+doc_034,doc_034_the_clinical_symptoms_of_parkinson_s_disease.txt,The clinical symptoms of Parkinson's disease,PubMed – The clinical symptoms of Parkinson's disease,https://pubmed.ncbi.nlm.nih.gov/27401947/,the_clinical_symptoms_of_parkinson_s_disease,1
+doc_035,doc_035_parkinson_s_disease.txt,Parkinson's disease,PubMed – Parkinson's disease,https://pubmed.ncbi.nlm.nih.gov/33848468/,parkinson_s_disease,1
+doc_036,doc_036_iron_deficiency_in_adults_a_review.txt,Iron Deficiency in Adults: A Review,PubMed – Iron Deficiency in Adults: A Review,https://pubmed.ncbi.nlm.nih.gov/40159291/,iron_deficiency_in_adults_a_review,1
+doc_037,doc_037_anemia_symptoms.txt,Anemia Symptoms,NIH/NHLBI – Anemia Symptoms,https://www.nhlbi.nih.gov/health/anemia/symptoms,anemia_symptoms,1
+doc_038,doc_038_hypothyroidism.txt,Hypothyroidism,PubMed – Hypothyroidism,https://pubmed.ncbi.nlm.nih.gov/28336049/,hypothyroidism,1
+doc_039,doc_039_hypothyroidism_diagnosis_and_treatment.txt,Hypothyroidism: Diagnosis and Treatment,PubMed – Hypothyroidism: Diagnosis and Treatment,https://pubmed.ncbi.nlm.nih.gov/33983002/,hypothyroidism_diagnosis_and_treatment,1
+doc_040,doc_040_migraine.txt,Migraine,NINDS/NIH – Migraine,https://www.ninds.nih.gov/health-information/disorders/migraine,migraine,1
+doc_041,doc_041_stroke_signs.txt,Stroke signs,NIH/NIA – Stroke signs,https://www.nia.nih.gov/health/stroke/stroke-signs-causes-and-treatment,stroke_signs,1
+doc_042,doc_042_heart_failure_symptoms.txt,Heart Failure Symptoms,NHLBI/NIH – Heart Failure Symptoms,https://www.nhlbi.nih.gov/health/heart-failure/symptoms,heart_failure_symptoms,1

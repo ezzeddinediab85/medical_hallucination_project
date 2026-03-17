@@ -1,0 +1,13 @@
+Titre: COPD
+Source: MedlinePlus – COPD
+URL: https://www.nlm.nih.gov/medlineplus/copdchronicobstructivepulmonarydisease.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quels symptômes la BPCO provoque-t-elle souvent ?
+  Réponse de référence: Une toux chronique, des expectorations, un essoufflement progressif et parfois une oppression thoracique.
+
+Mots-clés
+bpco, copd, provoque-t-elle, quels, souvent, symptômes

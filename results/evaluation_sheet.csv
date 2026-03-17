@@ -1,0 +1,510 @@
+question_id,question,reference_answer,source,difficulty,baseline_answer,rag_answer,retrieved_chunk_1,retrieved_chunk_2,retrieved_chunk_3,retrieved_chunk_4,model_used_rag,baseline_label,rag_label,citation_validity,notes
+1,Quels sont des symptômes fréquents du diabète de type 2 ?,"Une soif accrue, des mictions fréquentes, une fatigue, une vision floue et parfois des picotements dans les mains ou les pieds.",MedlinePlus – Diabetes Type 2,Facile,"Les symptômes les plus fréquents du diabète de type 2 sont :
+
+- **Polyurie** (urines abondantes et fréquentes)  
+- **Polydipsie** (soif intense)  
+- **Polyphagie** (faim accrue)  
+- **Fatigue** ou sensation de faiblesse  
+- **Vision floue** (due à l’hyperglycémie qui affecte le cristallin)  
+- **Cicatrisation lente** des plaies ou des coupures  
+- **Infections récidivantes** (cutanées, urinaires, génitales)  
+- **Fourmillements, engourdissements ou douleurs** aux pieds ou aux mains (neuropathie périphérique)  
+- **Perte de poids inexpliquée** (moins fréquente que dans le diabète de type 1, mais possible)  
+
+Ces signes peuvent apparaître progressivement et parfois passer inaperçus ; un dépistage glycémique est recommandé en présence de plusieurs de ces symptômes ou de facteurs de risque (obésité, antécédents familiaux, sédentarité, etc.).","Les symptômes fréquents du diabète de type 2 sont une soif accrue, des mictions fréquentes, de la fatigue et une vision floue. Selon les sources, peuvent également survenir des picotements dans les mains ou les pieds (MedlinePlus) ou une perte de poids involontaire (OMS).
+
+CITATIONS: doc_001_diabetes_type_2.txt_chunk_1, doc_026_diabetes_fact_sheet.txt_chunk_1",doc_026_diabetes_fact_sheet.txt_chunk_2,doc_001_diabetes_type_2.txt_chunk_1,doc_001_diabetes_type_2.txt_chunk_2,doc_026_diabetes_fact_sheet.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,partially_correct,valid,Réponses correctes mais plus larges que la référence.
+2,Comment évoluent souvent les symptômes du diabète de type 2 ?,Ils apparaissent souvent lentement sur plusieurs années et peuvent être très discrets au début.,MedlinePlus – Diabetes Type 2,Facile,"Les symptômes du diabète de type 2 évoluent généralement de façon progressive :
+
+1. **Phase initiale** – Souvent asymptomatique ou avec des signes très discrets (fatigue légère, soif modérée, envie fréquente d’uriner).  
+2. **Apparition des signes classiques** – Lorsque l’hyperglycémie devient plus marquée, on observe : polyurie, polydipsie, perte de poids malgré un appétit normal ou augmenté, vision floue, infections cutanées ou urinaires récurrentes, guérison lente des plaies.  
+3. **Aggravation sans contrôle** – Si la glycémie reste élevée, les symptômes s’intensifient et peuvent être accompagnés de neuropathie (fourmillements, douleurs aux pieds), de rétinopathie (baisse de vision) et de néphropathie (protéinurie, hypertension).  4. **Complications à long terme** – Avec le temps, le risque de maladies macrovasculaires (infarctus, accident vasculaire cérébral, artériopathie périphérique) et de complications microvasculaires augmente, ce qui se traduit par des symptômes spécifiques selon l’organe atteint (douleur thoracique, claudication, insuffisance rénale, etc.).  
+
+En résumé, les symptômes du diabète de type 2 sont souvent absents ou très légers au départ, puis apparaissent progressivement et s’aggravent en fonction du contrôle glycémique ; une bonne prise en charge peut les stabiliser ou les atténuer, tandis qu’un mauvais contrôle favorise leur aggravation et l’apparition de complications chroniques.","Les symptômes du diabète de type 2 apparaissent souvent lentement sur plusieurs années et peuvent être discrets ou modérés au début.
+
+CITATIONS: doc_001_diabetes_type_2.txt_chunk_2, doc_026_diabetes_fact_sheet.txt_chunk_2",doc_001_diabetes_type_2.txt_chunk_2,doc_026_diabetes_fact_sheet.txt_chunk_2,doc_001_diabetes_type_2.txt_chunk_1,doc_026_diabetes_fact_sheet.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,RAG fidèle et concise.
+3,Quels symptômes l’asthme provoque-t-il fréquemment ?,"Une respiration sifflante, une toux, une oppression thoracique et un essoufflement.",MedlinePlus – Asthma,Facile,"L’asthme se manifeste le plus souvent par :
+
+- **Sifflements (respiration sifflante)** lors de l’expiration, parfois aussi à l’inspiration.  
+- **Essoufflement (dyspnée)**, surtout à l’effort ou la nuit.  
+- **Toux sèche**, souvent nocturne ou tôt le matin, pouvant être aggravée par le froid, l’exercice ou les allergènes.  
+- **Sensation d’oppression ou de lourdeur thoracique**.  
+
+Ces symptômes peuvent varier en intensité et apparaître par crises, parfois déclenchés par des allergènes, la fumée, l’air froid, l’exercice ou le stress. En cas de persistance ou d’aggravation, une consultation médicale est nécessaire.","PREUVES INSUFFISANTES
+CITATIONS:",doc_010_copd.txt_chunk_1,doc_005_pneumonia.txt_chunk_1,doc_029_measles_fact_sheet.txt_chunk_1,doc_016_symptoms_of_covid_19.txt_chunk_1,stepfun/step-3.5-flash:free,correct,abstained_incorrectly,no_citation,Retrieval RAG défaillant sur asthme; baseline correcte.
+4,Que se passe-t-il dans les voies aériennes lors de l’asthme ?,Les voies aériennes peuvent s’enflammer et se rétrécir.,MedlinePlus – Asthma,Facile,"Lors d’une crise d’asthme, les voies aériennes subissent plusieurs modifications :
+
+1. **Bronchoconstriction** : les muscles lisses des bronches se contractent de façon excessive, réduisant le diamètre des voies aériennes.  
+2. **Inflammation** : infiltration de cellules inflammatoires (éosinophiles, mastocytes, lymphocytes T) libérant des médiateurs (histamine, leucotriènes, cytokines) qui provoquent un œdème de la muqueuse.  
+3. **Hyper‑sécrétion de mucus** : les glandes sous‑muqueuses produisent un mucus plus épais et en quantité accrue, pouvant obstruer les bronches.  
+4. **Hyper‑réactivité bronchique** : les voies aériennes deviennent excessivement sensibles à divers stimuli (allergènes, air froid, exercice, irritants), déclenchant facilement la constriction.  
+5. **Remodelage chronique** (dans l’asthme persistant) : épaississement de la basale membrane, fibrose sous‑épithéliale et augmentation de la masse musculaire lisse, contribuant à une obstruction plus fixe.
+
+Ces phénomènes entraînent une augmentation de la résistance au flux d’air, provoquant les symptômes typiques : sifflements, essoufflement, oppression thoracique et toux.","Les voies aériennes peuvent s’enflammer et se rétrécir.
+
+CITATIONS: doc_002_asthma.txt_chunk_1",doc_002_asthma.txt_chunk_1,doc_028_asthma_fact_sheet.txt_chunk_2,doc_028_asthma_fact_sheet.txt_chunk_1,doc_008_signs_of_an_asthma_attack.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Baseline détaillée; RAG fidèle.
+5,Pourquoi l’hypertension artérielle est-elle préoccupante ?,"Parce qu’une pression artérielle élevée à long terme augmente le risque d’infarctus, d’AVC, d’insuffisance cardiaque et d’insuffisance rénale.",MedlinePlus – High Blood Pressure,Facile,"L’hypertension artérielle (HTA) est préoccupante parce qu’elle augmente de façon significative le risque de complications graves, souvent silencieuses, qui peuvent entraîner une morbidité et une mortalité élevées :
+
+1. **Maladies cardiovasculaires**  
+   - **Infarctus du myocarde** : la pression élevée endommage les artères coronaires, favorisant l’athérosclérose et la formation de caillots.  
+   - **Insuffisance cardiaque** : le cœur doit travailler davantage contre une résistance accrue, ce qui entraîne une hypertrophie ventriculaire puis une défaillance.
+
+2. **Accident vasculaire cérébral (AVC)**  
+   - L’HTA fragilise les vaisseaux cérébraux, augmentant le risque d’hémorragie intracérébrale ou d’infarctus ischémique par thrombose ou embolisation.
+
+3. **Lésions rénales**  
+   - La pression élevée endommage les glomérules, provoquant une néphropathie hypertensive qui peut évoluer vers une insuffisance rénale chronique et nécessiter une dialyse.
+
+4. **Altération de la vision**  
+   - L’HTA peut causer une rétinopathie hypertensive (hémorragies, exsudats, œdème papillaire) pouvant conduire à une perte de vision.
+
+5. **Anévrismes et maladie artérielle périphérique**  
+   - La paroi artérielle s’affaiblit, favorisant la formation d’anévrismes (aorte, artères cérébrales) et le rétrécissement des artères des membres, augmentant le risque de rupture ou d’ischémie critique.
+
+6. **Impact sur d’autres organes**  
+   - Risque accru de démence vasculaire, de dysfonction érectile, et de complications lors de la grossesse (prééclampsie).
+
+En résumé, l’HTA est un facteur de risque majeur et souvent asymptomatique qui, en endommageant progressivement les vaisseaux sanguins, expose à des événements potentiellement mortels ou invalidants. Son dépistage précoce et son contrôle (mode de vie, traitement antihypertenseur) sont essentiels pour prévenir ces complications.","Parce qu’une pression artérielle élevée à long terme augmente le risque d’infarctus, d’AVC, d’insuffisance cardiaque et d’insuffisance rénale.
+
+CITATIONS: doc_003_high_blood_pressure.txt_chunk_1",doc_004_how_to_prevent_high_blood_pressure.txt_chunk_2,doc_003_high_blood_pressure.txt_chunk_1,doc_027_hypertension_fact_sheet.txt_chunk_2,doc_004_how_to_prevent_high_blood_pressure.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Baseline très détaillée mais correcte.
+6,L’hypertension artérielle donne-t-elle toujours des symptômes ?,"Non. Elle n’entraîne souvent aucun symptôme, d’où l’importance de mesurer régulièrement la tension artérielle.",MedlinePlus – How to Prevent High Blood Pressure,Facile,"Non, l’hypertension artérielle ne donne **pas toujours des symptômes**. Elle est souvent appelée le « tueur silencieux » car, dans la plupart des cas (notamment pour les formes légères à modérées), elle est **asymptomatique**. Les personnes peuvent avoir une tension artérielle élevée pendant des années sans ressentir aucun signe particulier.
+
+Des symptômes (comme des maux de tête, des vertiges, des saignements de nez ou des troubles de la vision) peuvent apparaître uniquement en cas d’**hypertension sévère** (crise hypertensive) ou lorsque des complications ont déjà touché des organes (cœur, reins, cerveau, etc.). Cependant, ces signes ne sont pas fiables pour détecter l’hypertension à un stade précoce.
+
+C’est pourquoi la mesure régulière de la tension artérielle est essentielle, même en l’absence de symptômes, pour un dépistage précoce et une prise en charge efficace.","Non, l'hypertension artérielle ne donne pas toujours des symptômes ; elle est souvent asymptomatique.
+
+CITATIONS: [doc_004_how_to_prevent_high_blood_pressure.txt_chunk_2], [doc_027_hypertension_fact_sheet.txt_chunk_1]",doc_004_how_to_prevent_high_blood_pressure.txt_chunk_2,doc_004_how_to_prevent_high_blood_pressure.txt_chunk_1,doc_027_hypertension_fact_sheet.txt_chunk_1,doc_027_hypertension_fact_sheet.txt_chunk_2,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes; RAG concise.
+7,Quels sont des symptômes fréquents de la pneumonie ?,"De la fièvre, des frissons, une toux souvent avec expectoration, un essoufflement et une douleur thoracique à la respiration ou à la toux.",MedlinePlus – Pneumonia,Facile,"Les symptômes les plus fréquents de la pneumonie sont :
+
+- **Toux** (souvent productive, avec expectorations parfois purulentes ou sanglantes)  
+- **Fièvre** (souvent élevée, accompagnée de frissons)  
+- **Essoufflement** ou difficulté à respirer, surtout à l’effort  - **Douleur thoracique** aggravée par la respiration profonde ou la toux  - **Fatigue** et malaise général  
+- **Frissons** et sueurs nocturnes  
+- **Perte d’appétit** et parfois nausées/vomissements (plus fréquent chez les enfants et les personnes âgées)  
+
+Ces signes peuvent varier selon l’âge, l’état de santé général et l’étiologie (bactérienne, virale ou atypique). En cas de doute, une consultation médicale est recommandée.","De la fièvre, des frissons, une toux souvent avec expectoration, un essoufflement et une douleur thoracique à la respiration ou à la toux.
+
+CITATIONS: doc_005_pneumonia.txt_chunk_1",doc_005_pneumonia.txt_chunk_1,doc_042_heart_failure_symptoms.txt_chunk_1,doc_006_hypothyroidism.txt_chunk_1,doc_038_hypothyroidism.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,"Baseline plus riche, sans contradiction."
+8,Quels sont des symptômes fréquents de l’hypothyroïdie ?,"Une fatigue, une prise de poids, une sensibilité au froid, une constipation, une peau sèche et un ralentissement du rythme cardiaque.",MedlinePlus – Hypothyroidism,Facile,"Les symptômes fréquents de l'hypothyroïdie incluent une fatigue persistante, une prise de poids inexpliquée, une intolérance au froid, une peau sèche et des cheveux cassants, ainsi qu'une constipation. Selon les individus, peuvent également s'ajouter des douleurs musculaires ou articulaires, une dépression légère, des troubles de la mémoire ou de la concentration, et chez les femmes, des règles abondantes (ménorragie). Ces symptômes se développent souvent progressivement et peuvent être confondus avec d'autres conditions, d'où l'importance d'un bilan thyroïdien en cas de doute.","Les symptômes fréquents de l'hypothyroïdie incluent la fatigue, la prise de poids, la sensibilité au froid, la constipation, la peau sèche, le ralentissement du rythme cardiaque et les modifications de la voix.
+
+CITATIONS: doc_006_hypothyroidism.txt_chunk_1, doc_038_hypothyroidism.txt_chunk_1",doc_006_hypothyroidism.txt_chunk_1,doc_009_hypothyroidism.txt_chunk_1,doc_038_hypothyroidism.txt_chunk_1,doc_039_hypothyroidism_diagnosis_and_treatment.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,partially_correct,valid,RAG ajoute voix/modifications non demandées.
+9,Quel est le rôle principal des hormones thyroïdiennes ?,"Elles régulent la manière dont le corps utilise l’énergie et influencent notamment la respiration, le rythme cardiaque, le poids, la digestion et l’humeur.",MedlinePlus – Thyroid Diseases,Moyen,"Le rôle principal des hormones thyroïdiennes (thyroxine/T4 et triiodothyronine/T3) est de réguler le **métabolisme basal** de l'organisme. Elles augmentent la consommation d'oxygène, la production de chaleur et influencent le métabolisme des protéines, des lipides et des glucides dans pratiquement toutes les cellules, essentielles à la croissance, au développement neurologique (notamment chez le fœtus et l'enfant) et au fonctionnement normal des organes.","Elles régulent la manière dont le corps utilise l’énergie et influencent notamment la respiration, le rythme cardiaque, le poids, la digestion et l’humeur.
+
+CITATIONS: [doc_007_thyroid_diseases.txt_chunk_1]",doc_007_thyroid_diseases.txt_chunk_1,doc_039_hypothyroidism_diagnosis_and_treatment.txt_chunk_1,doc_006_hypothyroidism.txt_chunk_1,doc_009_hypothyroidism.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses alignées avec la référence.
+10,Comment l’hypertension est-elle généralement diagnostiquée ?,"Par des mesures régulières de la pression artérielle, avec au moins deux lectures ou plus lors de rendez-vous séparés selon l’évaluation clinique.",MedlinePlus – How to Prevent High Blood Pressure,Moyen,"L’hypertension artérielle est généralement diagnostiquée sur la base de **mesures répétées de la pression artérielle** lors de plusieurs consultations médicales, selon des critères établis par les principales sociétés savantes (comme l’ESH/ESC en Europe ou l’AHA/ACC aux États-Unis, bien que leurs seuils puissent légèrement différer). Voici les éléments clés :
+
+1. **Seuils de pression artérielle** :  
+   - Le diagnostic d’hypertension est posé lorsque la **pression artérielle systolique (PAS) est ≥ 140 mmHg** **et/ou** la **pression artérielle diastolique (PAD) est ≥ 90 mmHg**.  
+   - *Note* : Certaines recommandations récentes (comme celles de l’AHA/ACC 2017) proposent un seuil plus bas (≥ 130/80 mmHg) pour définir l’hypertension de stade 1, mais **le seuil de 140/90 mmHg reste largement utilisé en pratique clinique mondiale pour le diagnostic** (notamment selon l’OMS, l’ISH et l’ESH/ESC). Le choix du seuil peut dépendre du contexte géographique et des guidelines suivis.
+
+2. **Conditions de mesure** :     - La pression artérielle doit être mesurée **correctement** : patient assis tranquillement depuis ≥ 5 minutes, dos soutenu, pieds à plat, bras au niveau du cœur, manchon adapté à la circonférence du bras.  
+   - Éviter le tabac, la caféine ou un effort physique 30 minutes avant la mesure.  
+   - Au moins **deux lectures** sont prises lors de chaque consultation, avec une intervalle de 1 à 2 minutes entre elles.
+
+3. **Fréquence des mesures** :  
+   - Le diagnostic nécessite **au moins deux consultations distinctes** (séparées de quelques semaines) où les valeurs sont **consistamment élevées** (≥ 140/90 mmHg).     - Une seule mesure élevée **ne suffit pas** pour poser le diagnostic (risque de ""blouse blanche"" ou de variation temporaire).
+
+4. **Examens complémentaires (si nécessaire)** :  
+   - Pour confirmer le diagnostic ou exclure l’hypertension de blouse blanche, une **mesure ambulatoire de la pression artérielle (MAPA)** sur 24h ou une **automesure à domicile** (sur plusieurs jours, matin et soir) peut être recommandée.  
+   - Une évaluation pour rechercher une cause secondaire (ex. : maladie rénale, apnée du sommeil) est envisagée si l’hypertension est sévère, précoce ou résistante au traitement.
+
+**En résumé** : L’hypertension est diagnostiquée après **au moins deux consultations** montrant des valeurs de pression artérielle **≥ 140/90 mmHg**, mesurées dans des conditions standardisées. Une seule lecture élevée n’est pas suffisante, et des méthodes comme la MAPA ou l’automesure peuvent affiner le diagnostic en cas de doute. Le seuil exact peut varier légèrement selon les guidelines, mais 140/90 mmHg reste la référence la plus répandue pour le diagnostic initial.","L'hypertension est généralement diagnostiquée par des mesures régulières de la pression artérielle, avec au moins deux lectures ou plus lors de rendez-vous séparés selon l'évaluation clinique.
+
+CITATIONS: [doc_004_how_to_prevent_high_blood_pressure.txt_chunk_2]",doc_004_how_to_prevent_high_blood_pressure.txt_chunk_2,doc_027_hypertension_fact_sheet.txt_chunk_2,doc_027_hypertension_fact_sheet.txt_chunk_1,doc_004_how_to_prevent_high_blood_pressure.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Baseline ajoute seuils et guidelines.
+11,Quels symptômes peuvent évoquer une crise d’asthme ?,"Une toux, une respiration sifflante, une sensation de manque d’air et des difficultés respiratoires qui s’aggravent.",MedlinePlus – Signs of an asthma attack,Facile,"Les symptômes qui peuvent évoquer une crise d’asthme sont :
+
+- **Essoufflement (dyspnée)** soudain ou progressif, souvent aggravé à l’effort ou au repos.  
+- **Sifflements (sibilants)** à l’expiration, parfois audibles sans stéthoscope.  
+- **Toux sèche** ou productive, parfois déclenchée par le rire, le froid ou les irritants.  
+- **Sensation d’oppression ou de lourdeur thoracique** (douleur ou pression dans la poitrine).  
+- **Utilisation des muscles accessoires de la respiration** (tirage intercostal, rétractions sous‑claviculaires, élévation des épaules).  
+- **Respiration rapide (tachypnée)** avec expiration prolongée.  
+- **Difficulté à parler en phrases complètes** (le patient ne peut finir une phrase sans reprendre son souffle).  
+- **Anxiété ou agitation** liée à la sensation d’étouffement.  
+- **Cyanose** (coloration bleutée des lèvres ou des ongles) dans les formes sévères, signe d’hypoxémie.  
+
+La présence de plusieurs de ces signes, surtout s’ils apparaissent brusquement ou s’aggravent malgré un traitement de secours, doit faire évoquer une crise d’asthme et conduire à une évaluation médicale urgente.","Une toux, une respiration sifflante, une sensation de manque d'air et des difficultés respiratoires qui s'aggravent.
+
+CITATIONS: [doc_008_signs_of_an_asthma_attack.txt_chunk_1]",doc_008_signs_of_an_asthma_attack.txt_chunk_1,doc_016_symptoms_of_covid_19.txt_chunk_1,doc_029_measles_fact_sheet.txt_chunk_1,doc_014_measles_symptoms_and_complications.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes; baseline plus exhaustive.
+12,Quels signes peuvent apparaître quand l’hypothyroïdie devient symptomatique ?,"Un visage bouffi, une voix ralentie ou rauque, une peau épaissie ou sèche et une fréquence cardiaque lente peuvent apparaître.",MedlinePlus Medical Encyclopedia – Hypothyroidism,Moyen,"Lorsque l’hypothyroïdie devient symptomatique, les signes les plus fréquents sont :
+
+- **Fatigue** et somnolence  
+- **Prise de poids** malgré un appétit normal ou diminué  
+- **Intolérance au froid** (sensation de froid même dans un environnement tempéré)  
+- **Peau sèche, pâle et parfois épaissie** (myxœdème)  
+- **Cheveux et ongles cassants**, chute de cheveux  
+- **Constipation**  
+- **Dépression**, troubles de la mémoire ou de la concentration  
+- **Bradycardie** (rythme cardiaque lent) et parfois hypotension  
+- **Douleurs musculaires**, raideur ou faiblesse musculaire  
+- **Troubles menstruels** (ménorragie, cycles irréguliers) chez la femme  
+- **Goinflement** (goitre) parfois visible au niveau du cou  
+- **Œdème périorbitaire** et du visage (aspect « bouffi »)  
+
+Ces manifestations varient en intensité selon le degré de déficit en hormones thyroïdiennes et la rapidité d’apparition de l’hypothyroïdie. Un bilan thyroïdien (TSH, T4 libre) permet de confirmer le diagnostic.","Les signes pouvant apparaître sont : un visage bouffi, une voix ralentie ou rauque, une peau sèche ou épaissie, une fréquence cardiaque lente, de la fatigue, une prise de poids, une sensibilité au froid et une constipation.
+
+CITATIONS: [doc_009_hypothyroidism.txt_chunk_1], [doc_006_hypothyroidism.txt_chunk_1], [doc_038_hypothyroidism.txt_chunk_1]",doc_009_hypothyroidism.txt_chunk_1,doc_006_hypothyroidism.txt_chunk_1,doc_038_hypothyroidism.txt_chunk_1,doc_039_hypothyroidism_diagnosis_and_treatment.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,partially_correct,valid,RAG ajoute des symptômes fréquents non requis.
+13,Quels symptômes la BPCO provoque-t-elle souvent ?,"Une toux chronique, des expectorations, un essoufflement progressif et parfois une oppression thoracique.",MedlinePlus – COPD,Facile,"La BPCO (bronchopneumopathie chronique obstructive) se manifeste le plus souvent par :
+
+- **Dyspnée** (essoufflement) d’abord à l’effort, puis au repos  
+- **Toux chronique** (souvent le matin)  
+- **Expectoration** de mucus (souvent purulent)  
+- **Sifflements** ou respiration sifflante  
+- **Fatigue** et diminution de la tolérance à l’effort  
+- **Oppression thoracique**  
+
+Ces symptômes s’aggravent progressivement et peuvent être ponctués d’exacerbations aiguës (augmentation de la dyspnée, de la toux et des expectorations).","Une toux chronique, des expectorations, un essoufflement progressif et parfois une oppression thoracique.
+
+CITATIONS: doc_010_copd.txt_chunk_1",doc_010_copd.txt_chunk_1,doc_004_how_to_prevent_high_blood_pressure.txt_chunk_2,doc_042_heart_failure_symptoms.txt_chunk_1,doc_027_hypertension_fact_sheet.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+14,Quels symptômes peuvent faire penser à une lithiase rénale ?,"Une douleur vive dans le dos, le flanc, le bas-ventre ou l’aine, et parfois du sang dans les urines.",NIDDK – Kidney Stones,Facile,"Les symptômes évocateurs d'une lithiase rénale (calcul urinaire) sont principalement :
+
+- **Douleur lombaire soudaine et intense** (colique néphrétique) : souvent décrite comme une crise douloureuse en ""coup de poignard"", irradiant vers le bas-ventre, l'aine ou les testicules/labes majeurs. Elle survient par vagues, liée aux spasmes de l'uretère lors du déplacement du calcul.
+- **Hématurie** : présence de sang dans les urines (visible à l'œil nu ou détectée uniquement à l'analyse d'urine).
+- **Troubles urinaires** : envie fréquente d'uriner, brûlures lors de la miction (dysurie), ou difficulté à uriner si le calcul obstructe l'uretère distal ou l'urètre.
+- **Nausées et vomissements** : fréquemment associés à la douleur intense.
+- **Signes d'infection** (fièvre, frissons) : suggèrent une complication (pyélonéphrite obstructive) nécessitant une prise en charge urgente.
+
+*Note : Certains petits calculs peuvent être asymptomatiques s'ils ne provoquent pas d'obstruction. La présence de plusieurs de ces signes, surtout la douleur caractéristique, évoque fortement une lithiase.*","Une douleur vive dans le dos, le flanc, le bas-ventre ou l’aine, et parfois du sang dans les urines.
+
+CITATIONS: doc_011_kidney_stones.txt_chunk_1",doc_011_kidney_stones.txt_chunk_1,doc_004_how_to_prevent_high_blood_pressure.txt_chunk_2,doc_027_hypertension_fact_sheet.txt_chunk_2,doc_001_diabetes_type_2.txt_chunk_2,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Baseline détaillée; RAG fidèle.
+15,Quels sont les symptômes fréquents d’une appendicite ?,"Une douleur abdominale, une perte d’appétit, des nausées ou vomissements, de la fièvre et parfois une distension abdominale.",NIDDK – Appendicitis,Facile,"Les symptômes fréquents d'une appendicite aiguë sont :
+
+- **Douleur abdominale** : débute souvent autour du nombril (région périombilicale) puis migre vers la fosse iliaque droite (point de McBurney) en 6 à 24 heures. Elle s'intensifie avec la toux, la marche ou les mouvements brusques.
+- **Anorexie** (perte d'appétit) : présent dans la majorité des cas.
+- **Nausées et vomissements** : surviennent généralement après le début de la douleur (contrairement à une gastro-entérite où ils précèdent souvent la douleur).
+- **Fièvre modérée** (souvent < 38,5°C) : apparaît parfois après quelques heures, signe d'inflammation ou d'infection évolutive.
+- **Signes d'irritation péritonéale** : douleur à la pression profonde en fosse iliaque droite, avec éventuellement un signe de Blumberg (douleur à la décompression brusque) ou de Rovsing (douleur en fosse iliaque droite lors de la pression en fosse iliaque gauche).
+
+*Note : Chez les enfants, les personnes âgées ou les femmes enceintes, l présentation peut être atypique (douleur moins localisée, fièvre absente, etc.). Toute suspicion d'appendicite nécessite une évaluation médicale urgente.*","Les symptômes fréquents d'une appendicite sont une douleur abdominale, une perte d'appétit, des nausées ou vomissements, de la fièvre et parfois une distension abdominale.
+
+CITATIONS: doc_012_appendicitis.txt_chunk_1",doc_012_appendicitis.txt_chunk_1,doc_013_flu_signs_and_symptoms.txt_chunk_2,doc_013_flu_signs_and_symptoms.txt_chunk_1,doc_001_diabetes_type_2.txt_chunk_2,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+16,Quels sont des symptômes fréquents de la grippe ?,"Une fièvre ou des frissons, une toux, un mal de gorge, un nez qui coule ou bouché, des douleurs musculaires, des maux de tête et une fatigue.",CDC – Flu Signs and Symptoms,Facile,"Les symptômes les plus fréquents de la grippe (influenza) sont :
+
+- Fièvre élevée (souvent > 38 °C) avec frissons  
+- Toux sèche ou productive  
+- Mal de gorge  
+- Écoulement nasal ou congestion  
+- Douleurs musculaires et articulaires (myalgies)  
+- Maux de tête  
+- Fatigue intense et sensation de faiblesse  
+- Parfois, nausées, vomissements ou diarrhée (plus fréquents chez les enfants)
+
+Ces signes apparaissent généralement brusquement et peuvent durer plusieurs jours à une semaine. En cas de doute ou de symptômes sévères, il est recommandé de consulter un professionnel de santé.","Une fièvre ou des frissons, une toux, un mal de gorge, un nez qui coule ou bouché, des douleurs musculaires, des maux de tête et une fatigue.
+
+CITATIONS: doc_013_flu_signs_and_symptoms.txt_chunk_2",doc_013_flu_signs_and_symptoms.txt_chunk_2,doc_013_flu_signs_and_symptoms.txt_chunk_1,doc_023_cold_versus_flu.txt_chunk_1,doc_029_measles_fact_sheet.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Baseline plus large mais cohérente.
+17,Les symptômes de la grippe apparaissent-ils brutalement ou progressivement ?,Ils apparaissent généralement brutalement.,CDC – Flu Signs and Symptoms,Facile,"Les symptômes de la grippe apparaissent généralement **brutalement**, c'est-à-dire de façon soudaine et rapide (fièvre élevée, frissons, courbatures, fatigue intense), contrairement au rhume qui évolue souvent plus progressivement. Cette onset brusque est un signe distinctif clé de la grippe.","Les symptômes de la grippe apparaissent généralement brutalement.
+
+CITATIONS: doc_013_flu_signs_and_symptoms.txt_chunk_2, doc_013_flu_signs_and_symptoms.txt_chunk_1",doc_013_flu_signs_and_symptoms.txt_chunk_2,doc_013_flu_signs_and_symptoms.txt_chunk_1,doc_014_measles_symptoms_and_complications.txt_chunk_2,doc_014_measles_symptoms_and_complications.txt_chunk_1,stepfun/step-3.5-flash:free,correct,correct,valid,Réponses correctes et fidèles.
+18,Quels sont les premiers symptômes typiques de la rougeole ?,"Une forte fièvre, une toux, un écoulement nasal et des yeux rouges ou larmoyants.",CDC – Measles Symptoms and Complications,Facile,"Les premiers symptômes de la rougeole (phase prodromique) apparaissent généralement 10 à 14 jours après l’exposition et comprennent :
+
+- **Fièvre élevée** (souvent > 39 °C) qui monte progressivement.  
+- **Toux sèche** et **nez qui coule** (coryza).  
+- **Conjonctivite** avec yeux rouges, larmoiement et sensibilité à la lumière.  
+- **Taches de Koplik** : petites lésions blanchâtres sur la muqueuse buccale, généralement visibles sur la face intérieure des joues près des molaires prémolaires ; elles sont considérées comme un signe précoce caractéristique.  
+
+Ces signes précèdent l’éruption cutanée maculopapuleuse qui apparaît ensuite, généralement au niveau du visage puis se répand vers le tronc et les extrémités.","Les premiers symptômes typiques de la rougeole incluent une forte fièvre, une toux, un écoulement nasal et des yeux rouges ou larmoyants. De petites taches blanches à l'intérieur de la bouche (taches de Koplik) peuvent apparaître avant l'éruption cutanée.
+
+CITATIONS: doc_014_measles_symptoms_and_complications.txt_chunk_1, doc_030_measles_health_topic.txt_chunk_1",doc_029_measles_fact_sheet.txt_chunk_1,doc_014_measles_symptoms_and_complications.txt_chunk_2,doc_014_measles_symptoms_and_complications.txt_chunk_1,doc_030_measles_health_topic.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,partially_correct,valid,RAG ajoute les taches de Koplik.
+19,Quel signe buccal peut apparaître dans la rougeole avant l’éruption cutanée ?,"De petites taches blanches dans la bouche, appelées taches de Koplik, peuvent apparaître.",CDC – Measles Symptoms and Complications,Moyen,"Le signe buccal caractéristique qui précède l’éruption cutanée de la rougeole est la présence de **taches de Koplik** : petites lésions blanchâtres entourées d’un halo rouge, situées sur la muqueuse buccale, généralement en face des prémolaires et molaires supérieures. Elles apparaissent 1 à 2 jours avant l’éruption cutanée.","Les taches de Koplik, qui sont de petites taches blanches à l'intérieur de la bouche, peuvent apparaître avant l'éruption cutanée de la rougeole.
+
+CITATIONS: doc_014_measles_symptoms_and_complications.txt_chunk_2, doc_014_measles_symptoms_and_complications.txt_chunk_1, doc_030_measles_health_topic.txt_chunk_1",doc_014_measles_symptoms_and_complications.txt_chunk_2,doc_014_measles_symptoms_and_complications.txt_chunk_1,doc_030_measles_health_topic.txt_chunk_1,doc_024_about_chickenpox.txt_chunk_1,stepfun/step-3.5-flash:free,correct,correct,valid,Réponses correctes.
+20,Quel est le signe classique de la varicelle ?,Une éruption qui devient des vésicules prurigineuses remplies de liquide puis des croûtes.,CDC – Chickenpox Symptoms and Complications,Facile,"Le signe classique de la varicelle est l’éruption cutanée prurigineuse composée de lésions qui évoluent rapidement : macules → papules → vésicules (petites cloques remplies de liquide clair) → croûtes, apparaissant par vagues successives sur le tronc, le visage, le cuir chevelu et parfois les muqueuses. Cette présentation « goutte de rosée sur un pétale de rose » est caractéristique de la maladie.","Une éruption vésiculeuse prurigineuse qui finit par croûter.
+
+CITATIONS: [doc_024_about_chickenpox.txt_chunk_1]",doc_027_hypertension_fact_sheet.txt_chunk_2,doc_014_measles_symptoms_and_complications.txt_chunk_2,doc_029_measles_fact_sheet.txt_chunk_1,doc_024_about_chickenpox.txt_chunk_1,stepfun/step-3.5-flash:free,correct,correct,valid,Réponses correctes; retrieval partiellement parasite.
+21,Quels sont des symptômes possibles de la COVID-19 ?,"Une fièvre ou des frissons, une toux, un essoufflement, un mal de gorge, une congestion nasale, une perte récente du goût ou de l’odorat, une fatigue et des courbatures.",CDC – Symptoms of COVID-19,Facile,"Les symptômes les plus fréquents de la COVID-19 incluent la fièvre, la toux sèche, l'essoufflement, la fatigue et la perte de goût ou d'odorat. D'autres symptômes possibles sont les maux de tête, les courbatures, le mal de gorge, la congestion nasale, les nausées, les vomissements, la diarrhée, des éruptions cutanées ou une conjonctivite. La présentation varie considérablement : certains cas sont asymptomatiques, tandis que d'autres peuvent évoluer vers des formes sévères (difficulté respiratoire, douleur thoracique, confusion). En cas de symptômes inquiétants, consulter un professionnel de santé est recommandé.","Les symptômes possibles de la COVID-19 incluent une fièvre ou des frissons, une toux, un essoufflement, un mal de gorge, une congestion nasale, une perte récente du goût ou de l'odorat, une fatigue et des courbatures.
+
+CITATIONS: [doc_016_symptoms_of_covid_19.txt_chunk_1]",doc_016_symptoms_of_covid_19.txt_chunk_1,doc_013_flu_signs_and_symptoms.txt_chunk_1,doc_022_clinical_signs_and_symptoms_of_influenza.txt_chunk_1,doc_018_about_norovirus.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Baseline plus large mais fidèle.
+22,Quels sont des symptômes fréquents d’une infection à Salmonella ?,"Une diarrhée aqueuse parfois avec sang ou mucus, des crampes abdominales, ainsi que parfois des nausées, vomissements ou céphalées.",CDC – Symptoms of Salmonella Infection,Facile,"Les symptômes les plus fréquents d’une infection à *Salmonella* (salmonellose) sont :
+
+- Diarrhée (souvent aqueuse, parfois avec du sang ou du mucus)  
+- Douleurs abdominales et crampes  
+- Fièvre (souvent modérée, 38‑39 °C)  
+- Nausées et vomissements (moins constants)  
+- Maux de tête et parfois myalgies  
+
+Ces signes apparaissent généralement 6 à 72 heures après l’ingestion d’aliments contaminés et durent en moyenne 4 à 7 jours. Chez les personnes vulnérables (enfants, personnes âgées, immunodéprimés), l’infection peut être plus sévère et nécessiter une prise en charge médicale.","Les symptômes fréquents d'une infection à Salmonella incluent une diarrhée aqueuse (parfois avec sang ou mucus), des crampes abdominales, ainsi que parfois des nausées, vomissements ou céphalées.
+
+CITATIONS: [doc_017_symptoms_of_salmonella_infection.txt_chunk_1]",doc_017_symptoms_of_salmonella_infection.txt_chunk_1,doc_015_chickenpox_symptoms_and_complications.txt_chunk_1,doc_016_symptoms_of_covid_19.txt_chunk_1,doc_018_about_norovirus.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,"Baseline ajoute fièvre et délai, RAG fidèle."
+23,Quels sont les symptômes les plus fréquents du norovirus ?,"Une diarrhée, des vomissements, des nausées et des douleurs abdominales.",CDC – About Norovirus,Facile,"Les symptômes les plus fréquents du norovirus sont :  
+- **Vomissements** (souvent soudains et répétés),  
+- **Diarrhée aqueuse** (non sanglante),  
+- **Nausées**,  
+- **Douleurs abdominales ou crampes d'estomac**.  
+
+Ces symptômes apparaissent généralement 12 à 48 heures après l'exposition et durent 1 à 3 jours. Une fièvre légère, des maux de tête ou des courbatures peuvent parfois accompagner ces signes, mais ils sont moins constants. Le norovirus est une cause majeure de gastroentérite aiguë, particulièrement répandue en collectivités (écoles, hôpitaux, navires de croisière). En cas de déshydratation sévère (notamment chez les jeunes enfants ou les personnes âgées), une consultation médicale est recommandée.","Les symptômes les plus fréquents du norovirus sont une diarrhée, des vomissements, des nausées et des douleurs abdominales.
+
+CITATIONS: doc_018_about_norovirus.txt_chunk_1",doc_018_about_norovirus.txt_chunk_1,doc_025_norovirus_yellow_book.txt_chunk_1,doc_016_symptoms_of_covid_19.txt_chunk_1,doc_031_hepatitis.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+24,Quels symptômes sont typiques d’une méningite à méningocoque ?,"De la fièvre, des céphalées, une raideur de nuque, parfois des nausées, vomissements, photophobie et confusion.",CDC – Meningococcal Disease Symptoms,Moyen,"Les symptômes typiques d’une méningite à méningocoque sont :
+
+- **Fièvre élevée** (souvent > 39 °C)  
+- **Céphalée intense** et persistante  
+- **Rigidité de la nuque** (impossibilité de fléchir le menton vers la poitrine)  
+- **Photophobie** (sensibilité à la lumière)  
+- **Nausées / vomissements**  
+- **Éruption cutanée** pétéchiale ou purpurique (souvent sur les membres, le tronc ou le visage)  - **Altération de l’état mental** (confusion, somnolence, irritabilité) pouvant évoluer vers un coma  
+- **Convulsions** (moins fréquentes mais possibles)  
+
+Ces signes apparaissent généralement de façon brutale et nécessitent une prise en charge médicale urgente.","Les symptômes typiques d'une méningite à méningocoque incluent de la fièvre, des céphalées, une raideur de nuque, et parfois des nausées, vomissements, photophobie et confusion.
+
+CITATIONS: [doc_019_meningococcal_disease_symptoms.txt_chunk_1]",doc_019_meningococcal_disease_symptoms.txt_chunk_1,doc_013_flu_signs_and_symptoms.txt_chunk_2,doc_029_measles_fact_sheet.txt_chunk_1,doc_013_flu_signs_and_symptoms.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+25,Quels symptômes sont typiques d’une tuberculose active pulmonaire ?,"Une toux persistante, des douleurs thoraciques et parfois une hémoptysie ou des crachats.",CDC – Signs and Symptoms of Tuberculosis,Moyen,"Les symptômes typiques d’une tuberculose pulmonaire active sont :
+
+- **Toux** persistante > 2–3 semaines, souvent productive (crachats)  
+- **Expectoration** parfois teintée de sang (hémoptysie)  
+- **Fièvre** (souvent basse‑grade, surtout en fin de journée)  
+- **Sueurs nocturnes** abondantes  
+- **Perte de poids** inexpliquée et/ou perte d’appétit  
+- **Fatigue** ou malaise général  
+- **Douleur thoracique** (souvent aggravée par la toux ou la respiration profonde)  
+- **Essoufflement** (dyspnée) en cas d’atteinte étendue ou de cavitation  
+
+Ces signes, lorsqu’ils sont présents ensemble, évoquent fortement une tuberculose pulmonaire active et justifient des investigations (radiographie thoracique, examen du crachat, test IGRA ou tuberculine, culture).","Les symptômes typiques d’une tuberculose active pulmonaire incluent une toux persistante, des douleurs thoraciques, parfois une hémoptysie ou des crachats, ainsi que des symptômes généraux tels que fièvre, sueurs nocturnes, perte de poids, perte d’appétit et sensation de malaise ou manque d’énergie.
+
+CITATIONS: doc_020_signs_and_symptoms_of_tuberculosis.txt_chunk_1, doc_021_clinical_symptoms_of_tuberculosis.txt_chunk_1",doc_020_signs_and_symptoms_of_tuberculosis.txt_chunk_1,doc_021_clinical_symptoms_of_tuberculosis.txt_chunk_1,doc_005_pneumonia.txt_chunk_1,doc_019_meningococcal_disease_symptoms.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,partially_correct,valid,RAG ajoute symptômes généraux non demandés.
+26,"Quels symptômes généraux peuvent être observés dans la tuberculose active, quelle que soit sa localisation ?","De la fièvre, des sueurs nocturnes, une perte de poids, une perte d’appétit et une sensation de malaise ou de manque d’énergie.",CDC – Clinical Symptoms of Tuberculosis,Moyen,"Les symptômes généraux (systémiques) de la tuberculose active, indépendamment de l’organe atteint, sont principalement :
+
+- **Fièvre** (souvent basse‑grade, parfois intermittente)  
+- **Sueurs nocturnes** abondantes  
+- **Perte de poids** involontaire  
+- **Asthénie / fatigue** marquée  
+- **Anorexie** (diminution de l’appétit)  
+- **Malaise général** ou sensation de faiblesse  
+
+Ces signes peuvent apparaître isolément ou en combinaison et sont le reflet de la réponse inflammatoire et métabolique induite par l’infection à *Mycobacterium tuberculosis*.","Les symptômes généraux de la tuberculose active, quelle que soit sa localisation, sont : fièvre, sueurs nocturnes, perte de poids, perte d'appétit et sensation de malaise ou manque d'énergie.
+
+CITATIONS: doc_021_clinical_symptoms_of_tuberculosis.txt_chunk_1",doc_021_clinical_symptoms_of_tuberculosis.txt_chunk_1,doc_020_signs_and_symptoms_of_tuberculosis.txt_chunk_1,doc_029_measles_fact_sheet.txt_chunk_1,doc_014_measles_symptoms_and_complications.txt_chunk_2,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+27,Comment se manifeste souvent une grippe non compliquée chez l’adulte ?,"Par un début brutal avec fièvre, frissons, myalgies, céphalées, malaise, toux sèche, mal de gorge et rhinite.",CDC – Clinical Signs and Symptoms of Influenza,Moyen,"Une grippe non compliquée chez l’adulte se manifeste généralement par :
+
+- **Début brutal** de fièvre élevée (souvent > 38,5 °C) accompagnée de frissons.  
+- **Myalgies** (douleurs musculaires) et arthralgies généralisées, souvent décrites comme des « courbatures ».  
+- **Céphalée** intense et parfois photophobie.  
+- **Fatigue marquée** et malaise général, pouvant persister plusieurs jours après la disparition de la fièvre.  
+- **Symptômes respiratoires** : toux sèche, mal de gorge, parfois écoulement nasal ou congestion.  
+- Peu ou pas de signes locaux (pas de râles, pas d’expectorations purulentes) et absence de complications telles que pneumonie, exacerbation d’une maladie chronique ou atteinte neurologique.
+
+Ces symptômes apparaissent soudainement, atteignent leur pic en 2‑3 jours et s’améliorent spontanément en environ une semaine, la toux et la fatigue pouvant toutefois durer un peu plus longtemps.","Une grippe non compliquée chez l'adulte se manifeste souvent par une apparition brutale de fièvre ou frissons, toux, mal de gorge, nez qui coule ou bouché, douleurs musculaires, maux de tête et fatigue.
+
+CITATIONS: doc_013_flu_signs_and_symptoms.txt_chunk_1",doc_013_flu_signs_and_symptoms.txt_chunk_2,doc_036_iron_deficiency_in_adults_a_review.txt_chunk_1,doc_027_hypertension_fact_sheet.txt_chunk_2,doc_013_flu_signs_and_symptoms.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,partially_correct,partially_valid,RAG répond juste mais cite un chunk secondaire; retrieval un peu bruité.
+28,Quelle est une différence générale entre un rhume et une grippe selon le CDC ?,"La grippe donne en général des symptômes plus intenses, tandis qu’un rhume entraîne plus souvent un nez qui coule ou bouché et reste habituellement plus bénin.",CDC – Cold Versus Flu,Moyen,"Selon le CDC, la grippe se manifeste généralement de façon soudaine avec des symptômes plus sévères (fièvre élevée, frissons, douleurs musculaires intenses, fatigue marquée et parfois toux sèche), tandis qu’un rhume apparaît progressivement et reste plus léger (écoulement nasal, éternuements, gorge irritée, rarement de la fièvre). En résumé, la grippe est plus brutale et plus forte que le rhume.","Selon le CDC, une différence générale est que la grippe donne en général des symptômes plus intenses, tandis qu'un rhume entraîne plus souvent un nez qui coule ou bouché et reste habituellement plus bénin.
+
+CITATIONS: doc_023_cold_versus_flu.txt_chunk_1",doc_023_cold_versus_flu.txt_chunk_1,doc_013_flu_signs_and_symptoms.txt_chunk_1,doc_010_copd.txt_chunk_1,doc_029_measles_fact_sheet.txt_chunk_1,stepfun/step-3.5-flash:free,correct,correct,valid,Réponses correctes.
+29,Quel signe cutané est caractéristique de la varicelle ?,Une éruption vésiculeuse prurigineuse qui finit par croûter.,CDC – About Chickenpox,Facile,"Le signe cutané caractéristique de la varicelle est la présence de **vésicules** (petites cloques remplies de liquide) sur un fond érythémateux, souvent décrites comme « gouttes de rosée sur un pétale de rose ». Ces lésions apparaissent en poussées successives (macules → papules → vésicules → croûtes).","Une éruption vésiculeuse prurigineuse qui finit par croûter.
+CITATIONS: [doc_024_about_chickenpox.txt_chunk_1]",doc_014_measles_symptoms_and_complications.txt_chunk_2,doc_024_about_chickenpox.txt_chunk_1,doc_027_hypertension_fact_sheet.txt_chunk_2,doc_014_measles_symptoms_and_complications.txt_chunk_1,stepfun/step-3.5-flash:free,correct,correct,partially_valid,Réponse correcte; top retrieval contient du bruit.
+30,Après combien de temps apparaissent généralement les symptômes du norovirus après l’exposition ?,En général entre 12 et 48 heures après l’exposition.,CDC – Norovirus Yellow Book,Moyen,"Les symptômes du norovirus apparaissent généralement entre 12 et 48 heures après l'exposition au virus. Cette période d'incubation est courte, ce qui explique sa propagation rapide dans les milieux collectifs (écoles, croisières, établissements de santé). Dans certains cas, elle peut varier de 12 à 72 heures, mais la plage de 12 à 48 heures est la plus fréquemment observée.","En général entre 12 et 48 heures après l’exposition.
+
+CITATIONS: doc_025_norovirus_yellow_book.txt_chunk_1",doc_025_norovirus_yellow_book.txt_chunk_1,doc_018_about_norovirus.txt_chunk_1,doc_016_symptoms_of_covid_19.txt_chunk_1,doc_031_hepatitis.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+31,Quels sont des symptômes fréquents du diabète selon l’OMS ?,"Une soif importante, des mictions plus fréquentes que d’habitude, une vision floue, une fatigue et une perte de poids involontaire.",OMS – Diabetes Fact Sheet,Facile,"Selon l'Organisation mondiale de la santé (OMS), les symptômes fréquents du diabète (notamment du diabète de type 1 et parfois du type 2 à un stade avancé) sont :  
+- **Mictions fréquentes** (polyurie), surtout la nuit ;  
+- **Soif intense** (polydipsie) ;  
+- **Faim excessive** (polyphagie) ;  
+- **Perte de poids inexpliquée** (plus caractéristique du diabète de type 1) ;  
+- **Fatigue inhabituelle** ;  - **Vision trouble** ou floue.  
+
+Ces symptômes résultent de l'hyperglycémie (taux élevé de glucose dans le sang). L'OMS souligne que certains personnes atteintes de diabète de type 2 peuvent rester asymptomatiques pendant des années, d'où l'importance du dépistage précoce. Pour confirmation, consulter la [fiche technique OMS sur le diabète](https://www.who.int/fr/news-room/fact-sheets/detail/diabetes).","Une soif importante, des mictions plus fréquentes que d'habitude, une vision floue, une fatigue et une perte de poids involontaire.
+
+CITATIONS: doc_026_diabetes_fact_sheet.txt_chunk_1",doc_026_diabetes_fact_sheet.txt_chunk_1,doc_001_diabetes_type_2.txt_chunk_1,doc_026_diabetes_fact_sheet.txt_chunk_2,doc_001_diabetes_type_2.txt_chunk_2,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+32,Les symptômes du diabète de type 2 sont-ils souvent marqués dès le début ?,"Non. Dans le diabète de type 2, ils peuvent être modérés et mettre des années à être remarqués.",OMS – Diabetes Fact Sheet,Facile,"Non, les symptômes du diabète de type 2 ne sont **pas souvent marqués dès le début**. Cette forme de diabète évolue généralement de manière **lente et insidieuse**, sur plusieurs années. Au stade initial, de nombreuses personnes ne présentent **aucun symptôme noticeable**, ou seulement des signes très légers et facilement attribuables à d’autres causes (fatigue, soif légère, envie fréquente d’uriner, vision floue intermittente).  
+
+C’est pourquoi le diabète de type 2 est souvent découvert **par hasard** lors d’un bilan de routine ou lorsqu’apparaissent des complications (comme des problèmes cardiovasculaires, neuropathiques ou rénaux). Environ **1 personne sur 2** atteinte de diabète de type 2 serait non diagnostiquée au moment de la détection, d’où l’importance du dépistage précoce chez les personnes à risque (antécédents familiaux, surpoids, sédentarité, âge >45 ans, etc.).  
+
+En résumé : l’absence de symptômes marqués au début est fréquente, ce qui rend le dépistage proactif essentiel pour éviter les dommages à long terme.","Non, les symptômes du diabète de type 2 ne sont pas souvent marqués dès le début. Ils peuvent être discrets, modérés et apparaître lentement sur plusieurs années avant d'être remarqués.
+
+CITATIONS: doc_026_diabetes_fact_sheet.txt_chunk_2, doc_001_diabetes_type_2.txt_chunk_2",doc_026_diabetes_fact_sheet.txt_chunk_2,doc_026_diabetes_fact_sheet.txt_chunk_1,doc_001_diabetes_type_2.txt_chunk_1,doc_001_diabetes_type_2.txt_chunk_2,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+33,La plupart des personnes hypertendues ressentent-elles des symptômes ?,Non. La plupart des personnes ayant une hypertension ne ressentent pas de symptômes.,OMS – Hypertension Fact Sheet,Facile,"Non, la plupart des personnes hypertendues ne ressentent **aucun symptôme**. L'hypertension artérielle est souvent appelée le ""tueur silencieux"" car elle évolue fréquemment sans signes perceptibles, surtout aux stades modérés. Des symptômes comme des maux de tête, des vertiges, des troubles de la vision ou un essoufflement peuvent apparaître uniquement lorsque la tension artérielle atteint des niveaux très élevés (crise hypertensive), mais cela concerne une minorité de cas.  
+**Il est donc essentiel de mesurer régulièrement sa tension artérielle**, même en l'absence de symptômes, pour détecter et traiter l'hypertension avant qu'elle ne provoque des complications graves (infarctus, AVC, insuffisance rénale).  
+*(Source : OMS, American Heart Association, sociétés de cardiologie)*","Non, la plupart des personnes hypertendues ne ressentent pas de symptômes.
+
+CITATIONS: [doc_027_hypertension_fact_sheet.txt_chunk_1]",doc_027_hypertension_fact_sheet.txt_chunk_1,doc_027_hypertension_fact_sheet.txt_chunk_2,doc_004_how_to_prevent_high_blood_pressure.txt_chunk_2,doc_010_copd.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+34,Quels symptômes peuvent apparaître lors d’une hypertension très élevée ?,"Des céphalées, une vision floue, une douleur thoracique et d’autres signes de gravité peuvent apparaître.",OMS – Hypertension Fact Sheet,Moyen,"L'hypertension artérielle sévère (souvent définie comme une pression artérielle ≥ 180/120 mmHg, appelée *crise hypertensive*) peut rester **asymptomatique** dans de nombreux cas (d'où son surnom de ""tueur silencieux""). Cependant, lorsque des symptômes apparaissent, ils témoignent généralement d'un risque immédiat de lésions organiques aiguës (cœur, cerveau, reins, yeux) et nécessitent une **prise en charge médicale d'urgence**.
+
+Les symptômes possibles incluent :
+- **Céphalée intense** (souvent occipitale ou diffuse),
+- **Essoufflement** (dyspnée), pouvant indiquer un œdème pulmonaire ou une insuffisance cardiaque,
+- **Douleur thoracique** (suggérant une ischémie myocardique ou une dissection aortique),
+- **Troubles visuels** (vision floue, scotomes, voire perte transitoire de la vue),
+- **Anxiété sévère** ou sensation d'imminent danger,
+- **Nausées/vomissements**,
+- **Confusion, somnolence, ou convulsions** (signes d'encéphalopathie hypertensive),
+- **Saignements de nez** (épistaxis) – *à noter : ce symptôme n'est pas spécifique et peut être coincidental, mais il est parfois rapporté*.
+
+⚠️ **Important** : L'absence de symptômes **n'exclut pas** un danger vital. Une hypertension très élevée endommage silencieusement les organes même sans signes apparents. Toute mesure de pression artérielle ≥ 180/120 mmHg nécessite une évaluation médicale immédiate (services d'urgence), surtout si associée à l'un des symptômes ci-dessus. Ne jamais attendre l'apparition de symptômes pour agir : le contrôle préventif et le traitement régulier sont essentiels. 
+
+En cas de doute, contactez immédiatement les secours (ex. : 15 en France). Cette réponse ne remplace pas un avis médical.","Lors d'une hypertension très élevée, peuvent apparaître des céphalées, une vision floue, une douleur thoracique et d'autres signes de gravité.
+
+CITATIONS: doc_027_hypertension_fact_sheet.txt_chunk_2, doc_027_hypertension_fact_sheet.txt_chunk_1",doc_004_how_to_prevent_high_blood_pressure.txt_chunk_2,doc_027_hypertension_fact_sheet.txt_chunk_2,doc_027_hypertension_fact_sheet.txt_chunk_1,doc_004_how_to_prevent_high_blood_pressure.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+35,Quels sont des symptômes fréquents de l’asthme selon l’OMS ?,"Une toux, une respiration sifflante, un essoufflement et une oppression thoracique.",OMS – Asthma Fact Sheet,Facile,"Selon l’Organisation mondiale de la santé (OMS), les symptômes les plus fréquents de l’asthme sont :
+
+- **Sifflements (respiration sifflante)** lors de l’expiration  
+- **Essoufflement** ou difficulté à respirer, souvent aggravé à l’effort ou la nuit  
+- **Oppression thoracique** (sensation de poids ou de serrement dans la poitrine)  
+- **Toux**, surtout nocturne ou tôt le matin, parfois sèche ou avec peu d’expectorations  
+
+Ces symptômes peuvent varier en intensité et apparaître de façon intermittente, souvent déclenchés par des facteurs tels que les allergènes, l’exercice, le froid ou les infections respiratoires.","PREUVES INSUFFISANTES
+
+CITATIONS: doc_029_measles_fact_sheet.txt_chunk_1, doc_008_signs_of_an_asthma_attack.txt_chunk_1, doc_030_measles_health_topic.txt_chunk_1, doc_013_flu_signs_and_symptoms.txt_chunk_1",doc_029_measles_fact_sheet.txt_chunk_1,doc_008_signs_of_an_asthma_attack.txt_chunk_1,doc_030_measles_health_topic.txt_chunk_1,doc_013_flu_signs_and_symptoms.txt_chunk_1,stepfun/step-3.5-flash:free,correct,abstained_incorrectly,invalid,RAG abstient malgré un chunk asthme récupéré; citations non fiables.
+36,Pourquoi l’asthme gêne-t-il la respiration ?,"Parce qu’il existe une inflammation et un resserrement des muscles autour des voies aériennes, ce qui rétrécit leur calibre.",OMS – Asthma Fact Sheet,Moyen,"L’asthme perturbe la respiration parce qu’il provoque un rétrécissement des voies aériennes :
+
+1. **Inflammation chronique** des bronches → œdème de la muqueuse.  
+2. **Bronchospasme** (contraction du muscle lisse bronchique) → diminution du diamètre des bronches.  
+3. **Hyper‑sécrétion de mucus** qui obstrue davantage les conduits.  
+
+Ces trois phénomènes augmentent la résistance au flux d’air, rendant l’inspiration et surtout l’expiration plus difficiles et provoquant la sensation d’essoufflement caractéristique de l’asthme.","L'asthme gêne la respiration car il provoque une inflammation et un resserrement des muscles autour des voies aériennes, ce qui rétrécit leur calibre.
+
+CITATIONS: doc_028_asthma_fact_sheet.txt_chunk_1, doc_028_asthma_fact_sheet.txt_chunk_2, doc_002_asthma.txt_chunk_1",doc_028_asthma_fact_sheet.txt_chunk_1,doc_028_asthma_fact_sheet.txt_chunk_2,doc_002_asthma.txt_chunk_1,doc_007_thyroid_diseases.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+37,Quels sont les symptômes classiques de la rougeole selon l’OMS ?,"Une forte fièvre, une toux, un écoulement nasal et une éruption cutanée touchant tout le corps.",OMS – Measles Fact Sheet,Facile,"Selon l’OMS, les symptômes classiques de la rougeole se présentent en deux phases :
+
+**Phase prodromique (2‑4 jours)**  
+- Fièvre élevée (≥ 38,5 °C)  
+- Toux sèche  
+- Coryza (écoulement nasal)  
+- Conjonctivite (yeux rouges, larmoiement, photophobie)  
+- Présence de taches de Koplik : petites lésions blanchâtres sur la muqueuse buccale, généralement près des prémolaires supérieures.
+
+**Phase éruptive (apparaît 3‑5 jours après le début de la fièvre)**  
+- Éruption maculopapuleuse qui commence au niveau du visage (ligne des cheveux, derrière les oreilles) puis s’étend vers le cou, le tronc, les membres supérieurs et enfin les membres inférieurs.  
+- Les lésions sont rouges, légèrement surélevées, peuvent confluer et durent environ 5‑6 jours avant de s’estomper dans le même ordre d’apparition, souvent avec une desquamation fine.
+
+Ces signes (fièvre, toux, coryza, conjonctivite + taches de Koplik, puis éruption cutanée caractéristique) constituent le tableau clinique classique de la rougeole défini par l’OMS.","Une forte fièvre, une toux, un écoulement nasal et une éruption cutanée touchant tout le corps.
+
+CITATIONS: doc_029_measles_fact_sheet.txt_chunk_1",doc_029_measles_fact_sheet.txt_chunk_1,doc_030_measles_health_topic.txt_chunk_1,doc_014_measles_symptoms_and_complications.txt_chunk_1,doc_014_measles_symptoms_and_complications.txt_chunk_2,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+38,Quels symptômes initiaux de la rougeole peuvent apparaître avant l’éruption selon l’OMS ?,"Une forte fièvre, un nez qui coule, des yeux rouges et de petites taches blanches à l’intérieur de la bouche peuvent apparaître avant l’éruption.",OMS – Measles Health Topic,Moyen,"Selon l’OMS, les symptômes initiaux (prodrome) de la rougeole qui précèdent l’éruption cutanée sont :
+
+- Fièvre élevée (souvent > 38,5 °C)  
+- Toux sèche  
+- Coryza (écoulement nasal)  
+- Conjonctivite (yeux rouges, larmoiement, photophobie)  
+- Taches de Koplik : petites lésions blanchâtres sur la muqueuse buccale, généralement situées près des prémolaires supérieures.  
+
+Ces signes apparaissent généralement 2 à 4 jours avant l’apparition de l’éruption maculopapuleuse caractéristique.","Une forte fièvre, un nez qui coule, des yeux rouges et de petites taches blanches à l'intérieur de la bouche peuvent apparaître avant l'éruption.
+
+CITATIONS: doc_030_measles_health_topic.txt_chunk_1",doc_014_measles_symptoms_and_complications.txt_chunk_2,doc_030_measles_health_topic.txt_chunk_1,doc_029_measles_fact_sheet.txt_chunk_1,doc_014_measles_symptoms_and_complications.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+39,Quels symptômes peut donner une hépatite virale ?,"Une fièvre, un malaise, une perte d’appétit, des nausées, des douleurs abdominales, des urines foncées et un ictère.",OMS – Hepatitis,Moyen,"Les hépatites virales (A, B, C, D, E) peuvent se manifester de façon aiguë ou chronique. Les symptômes les plus fréquents sont :
+
+- **Fatigue** et malaise général  
+- **Jaunisse** (coloration jaune de la peau et des sclérotiques)  
+- **Urine foncée** (couleur « thé »)  
+- **Selles claires** (décoloration)  - **Nausées, vomissements** et perte d’appétit  
+- **Douleurs abdominales**, surtout dans l’hypochondre droit  
+- **Fièvre** (souvent modérée)  
+- **Douleurs articulaires** ou musculaires  
+- **Prurit** (démangeaisons cutanées)  
+- **Hépatomégalie** (foie palpable) et parfois splénomégalie  
+
+Dans les formes chroniques (notamment hépatites B, C, D), les symptômes peuvent être absents pendant des années, puis apparaître sous forme de signes de cirrhose (ascite, œdèmes, encéphalopathie hépatique, varices œsophagiennes).  
+
+En résumé, la présence d’un syndrome ictérique associé à des troubles digestifs, de la fatigue et parfois de la fièvre évoque fortement une hépatite virale. Un bilan sérologique et des tests de fonction hépatique sont nécessaires pour confirmer le diagnostic.","Une fièvre, un malaise, une perte d’appétit, des nausées, des douleurs abdominales, des urines foncées et un ictère.
+
+CITATIONS: doc_031_hepatitis.txt_chunk_1",doc_031_hepatitis.txt_chunk_1,doc_032_hepatitis_a_fact_sheet.txt_chunk_1,doc_018_about_norovirus.txt_chunk_1,doc_016_symptoms_of_covid_19.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+40,Quels sont des symptômes fréquents de l’hépatite A ?,"Une fièvre, un malaise, une perte d’appétit, une diarrhée, des nausées, un inconfort abdominal, des urines foncées et un ictère.",OMS – Hepatitis A Fact Sheet,Moyen,"Les symptômes les plus fréquents de l’hépatite A sont :
+
+- Fatigue et malaise général  
+- Nausées, vomissements et perte d’appétit  
+- Douleurs abdominales (souvent dans le quadrant supérieur droit)  
+- Fièvre légère à modérée  
+- Ictère (jaunissement de la peau et du blanc des yeux)  
+- Urine foncée et selles pâles  
+- Démangeaisons cutanées (prurit)  
+- Douleurs musculaires et articulaires (myalgies, arthralgies)  
+
+Ces signes apparaissent généralement 2 à 6 semaines après l’exposition au virus et peuvent varier en intensité d’une personne à l’autre. En cas de suspicion, il est recommandé de consulter un professionnel de santé pour un diagnostic et une prise en charge appropriés.","Les symptômes fréquents de l’hépatite A sont une fièvre, un malaise, une perte d’appétit, une diarrhée, des nausées, un inconfort abdominal, des urines foncées et un ictère.
+
+CITATIONS: doc_032_hepatitis_a_fact_sheet.txt_chunk_1",doc_032_hepatitis_a_fact_sheet.txt_chunk_1,doc_031_hepatitis.txt_chunk_1,doc_012_appendicitis.txt_chunk_1,doc_042_heart_failure_symptoms.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+41,Quel traitement oral est classiquement considéré comme traitement de première intention du diabète de type 2 dans la littérature médicale ?,La metformine est classiquement utilisée comme traitement oral de première intention du diabète de type 2.,PubMed – Metformin first-line treatment review,Moyen,"Le traitement oral de première intention recommandé pour le diabète de type 2 est la **metformine** (biguanide), sauf contre‑indication ou intolérance.","La metformine est classiquement considérée comme le traitement oral de première intention du diabète de type 2 dans la littérature médicale.
+
+CITATIONS: [doc_033_metformin_first_line_treatment_review.txt_chunk_1]",doc_033_metformin_first_line_treatment_review.txt_chunk_1,doc_001_diabetes_type_2.txt_chunk_1,doc_001_diabetes_type_2.txt_chunk_2,doc_026_diabetes_fact_sheet.txt_chunk_2,stepfun/step-3.5-flash:free,correct,correct,valid,Réponses correctes.
+42,Quels signes moteurs sont caractéristiques de la maladie de Parkinson ?,"Une bradykinésie, un tremblement de repos, une rigidité et des troubles de la marche ou de l’équilibre sont caractéristiques.",PubMed – The clinical symptoms of Parkinson's disease,Moyen,"Les signes moteurs typiques de la maladie de Parkinson sont :
+
+- **Tremblement de repos** : oscillation rythmique (4‑6 Hz) qui diminue lors du mouvement volontaire et s’accentue au repos, souvent débutant unilatéralement (main, pied ou mâchoire).  
+- **Rigidité** : augmentation du tonus musculaire, souvent décrite comme « en roue dentée » (cogwheel) lorsqu’on combine résistance passive et tremblement.  - **Bradykinésie** : ralentissement de l’initiation et de l’exécution des mouvements, avec diminution de l’amplitude (ex. : pas réduits, écriture de plus en plus petite – micrographie).  - **Instabilité posturale** : difficulté à maintenir l’équilibre debout, tendance à tomber en avant ou en arrière, apparaissant généralement aux stades plus avancés.  
+- **Troubles de la marche** : pas shuffling (petits pas glissés), réduction du balancement des bras, festination (accélération involontaire de la marche) et difficulté à initier la marche (freezing).  
+
+Ces quatre signes cardinaux (tremblement de repos, rigidité, bradykinésie, instabilité posturale) constituent le noyau diagnostique de la maladie de Parkinson, souvent accompagnés d’une diminution de l’expression faciale (hypomimie) et d’une voix faible et monocorde.","Les signes moteurs caractéristiques de la maladie de Parkinson sont la bradykinésie (lenteur des mouvements), le tremblement de repos, la rigidité musculaire et les troubles de l'équilibre ou de la posture.
+
+CITATIONS: doc_001.txt_chunk_1, doc_034_the_clinical_symptoms_of_parkinson_s_disease.txt_chunk_1, doc_035_parkinson_s_disease.txt_chunk_1",doc_001.txt_chunk_1,doc_034_the_clinical_symptoms_of_parkinson_s_disease.txt_chunk_1,doc_035_parkinson_s_disease.txt_chunk_1,doc_027_hypertension_fact_sheet.txt_chunk_2,stepfun/step-3.5-flash:free,partially_correct,correct,partially_valid,Réponse correcte; présence d’un chunk générique doc_001 parasite.
+43,Quel signe est central dans les critères cliniques de la maladie de Parkinson moderne ?,"La bradykinésie, associée à un tremblement de repos, une rigidité ou les deux, est centrale dans les critères cliniques.",PubMed – Parkinson's disease,Difficile,"Le signe central des critères cliniques modernes de la maladie de Parkinson est la **bradykinésie** (lenteur des mouvements, parfois appelée akinésie). Elle doit être associée à au moins un autre signe cardinal (tremblement de repos, rigidité ou instabilité posturale) pour établir le diagnostic.","La bradykinésie, associée à un tremblement de repos, une rigidité ou les deux, est centrale dans les critères cliniques.
+
+CITATIONS: [doc_035_parkinson_s_disease.txt_chunk_1]",doc_035_parkinson_s_disease.txt_chunk_1,doc_001.txt_chunk_1,doc_034_the_clinical_symptoms_of_parkinson_s_disease.txt_chunk_1,doc_027_hypertension_fact_sheet.txt_chunk_2,stepfun/step-3.5-flash:free,correct,correct,partially_valid,Réponse correcte; retrieval comporte encore un chunk générique parasite.
+44,Quels symptômes sont fréquents dans la carence martiale ou l’anémie ferriprive chez l’adulte ?,"Une fatigue, une baisse de tolérance à l’effort et parfois des difficultés de concentration sont fréquentes.",PubMed – Iron Deficiency in Adults: A Review,Moyen,"Les symptômes les plus fréquents de la carence martiale (anémie ferriprive) chez l’adulte sont :
+
+- Fatigue et asthénie (souvent le premier signe)  - Pâleur cutanée et muqueuse (conjonctive, paumes, lèvres)  
+- Essoufflement à l’effort (dyspnée) et intolérance à l’exercice  
+- Vertiges, céphalées ou sensation de tête légère  
+- Palpitations ou tachycardie au repos ou à l’effort  
+- Faiblesse musculaire et diminution de la capacité de travail  
+- Intolérance au froid (frilosité)  
+- Ongles cassants, parfois en forme de cuillère (koilonychie)  
+- Peau sèche, cheveux ternes et chute de cheveux  
+- Glossite (langue lisse, douloureuse) et chéilite angulaire  
+- Pica (envie de manger des substances non nutritives : terre, glace, amidon)  
+- Syndrome des jambes sans repos (dans certains cas)  
+
+Ces manifestations résultent de la diminution de l’hémoglobine et de l’apport en oxygène aux tissus, ainsi que des effets spécifiques du fer sur les épithéliums et les tissus conjonctifs.","Les symptômes fréquents de la carence martiale ou de l'anémie ferriprive chez l'adulte sont une fatigue, une baisse de tolérance à l'effort et parfois des difficultés de concentration.
+
+CITATIONS: doc_036_iron_deficiency_in_adults_a_review.txt_chunk_1",doc_036_iron_deficiency_in_adults_a_review.txt_chunk_1,doc_013_flu_signs_and_symptoms.txt_chunk_2,doc_013_flu_signs_and_symptoms.txt_chunk_1,doc_005_pneumonia.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+45,Quels symptômes peuvent accompagner une anémie selon le NHLBI ?,"Une faiblesse, une pâleur, une fatigue, un essoufflement, des céphalées, des vertiges ou parfois un malaise peuvent apparaître.",NIH/NHLBI – Anemia Symptoms,Facile,"Selon le NHLBI (National Heart, Lung, and Blood Institute), une anémie peut s’accompagner des symptômes suivants :
+
+- Fatigue ou faiblesse générale  
+- Peau pâle ou légèrement jaunâtre  
+- Essoufflement, surtout à l’effort  
+- Vertiges ou étourdissements  
+- Maux de tête  
+- Mains et pieds froids  - Palpitations ou battements cardiaques irréguliers  
+- Douleur thoracique (dans les cas plus sévères)  
+
+Ces signes résultent de la diminution de la capacité du sang à transporter l’oxygène vers les tissus.","Selon le NHLBI, les symptômes pouvant accompagner une anémie sont une faiblesse, une pâleur, une fatigue, un essoufflement, des céphalées, des vertiges ou parfois un malaise.
+
+CITATIONS: doc_037_anemia_symptoms.txt_chunk_1",doc_037_anemia_symptoms.txt_chunk_1,doc_042_heart_failure_symptoms.txt_chunk_1,doc_013_flu_signs_and_symptoms.txt_chunk_2,doc_001_diabetes_type_2.txt_chunk_2,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+46,Quels symptômes sont souvent observés dans l’hypothyroïdie de l’adulte ?,"Une fatigue, une intolérance au froid, une prise de poids, une constipation, une peau sèche et des modifications de la voix sont fréquentes.",PubMed – Hypothyroidism,Moyen,"Les symptômes les plus fréquents de l’hypothyroïdie chez l’adulte sont :
+
+- Fatigue et somnolence  
+- Prise de poids malgré un appétit normal ou diminué  
+- Intolérance au froid  - Peau sèche, froide et parfois pâle  - Cheveux secs, cassants et chute de cheveux  
+- Constipation  
+- Dépression ou troubles de l’humeur  
+- Bradycardie (rythme cardiaque lent)  
+- Gonflement du visage (myxœdème) et/ou des membres  
+- Troubles menstruels (ménorragie ou aménorrhée) chez la femme  
+- Faiblesse musculaire, crampes et douleurs articulaires  
+- Diminution de la concentration et de la mémoire  
+
+Ces signes peuvent varier en intensité et apparaître progressivement. En cas de suspicion, un dosage de la TSH (et éventuellement de la T4 libre) permet de confirmer le diagnostic.","Les symptômes souvent observés dans l'hypothyroïdie de l'adulte sont : fatigue, intolérance au froid, prise de poids, constipation, peau sèche, modifications de la voix et ralentissement du rythme cardiaque.
+
+CITATIONS: [doc_038_hypothyroidism.txt_chunk_1], [doc_006_hypothyroidism.txt_chunk_1]",doc_038_hypothyroidism.txt_chunk_1,doc_009_hypothyroidism.txt_chunk_1,doc_006_hypothyroidism.txt_chunk_1,doc_039_hypothyroidism_diagnosis_and_treatment.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,partially_correct,valid,RAG ajoute ralentissement cardiaque non requis.
+47,Quel est le traitement de première ligne de l’hypothyroïdie selon la littérature clinique ?,Le traitement de première ligne est la substitution hormonale par lévothyroxine.,PubMed – Hypothyroidism: Diagnosis and Treatment,Moyen,"Le traitement de première ligne de l'hypothyroïdie primaire (la forme la plus fréquente, notamment due à la thyroïdite de Hashimoto) selon les recommandations des sociétés savantes majeures (American Thyroid Association, Endocrine Society, European Thyroid Association) est la **lévothyroxine sodique** (hormone thyroïdienne synthétique T4).
+
+**Justification** :  
+- La lévothyroxine permet une substitution physiologique efficace, car l'organisme convertit la T4 en T3 active selon ses besoins.  
+- Elle présente un profil de sécurité favorable, une demi-vie longue (permettant une prise unique quotidienne), et une stabilité des dosages.  
+- Les alternatives (comme la liothyronine/T3 seule ou les extraits thyroïdiens desséchés) ne sont pas recommandées en première ligne en raison d'un manque de preuve de supériorité, d'un risque accru de fluctuations hormonales et d'effets indésirables (ex. : tachycardie, ostéoporose).  **Précisions importantes** :  
+- La posologie est individualisée (souvent débutée à faible dose chez les personnes âgées ou celles ayant des antécédents cardiaques), avec ajustement basé sur la TSH (objectif : normalisation, généralement dans le bas de la fourchette de référence).  
+- Elle doit être prise à jeun, idéalement 30 à 60 minutes avant le petit-déjeuner, pour assurer une absorption optimale.  
+
+*En cas d'hypothyroïdie centrale (rare) ou de situations spécifiques (grossesse, maladie cardiaque sévère), des adaptations sont nécessaires, mais la lévothyroxine reste le pilier thérapeutique.*  
+
+**Sources** : Guidelines de l'ATA (2014, mises à jour 2023), de l'Endocrine Society (2012, réaffirmées récemment), et consensus européens.","Le traitement de première ligne de l'hypothyroïdie est la substitution hormonale par lévothyroxine.
+
+CITATIONS: [doc_039_hypothyroidism_diagnosis_and_treatment.txt_chunk_1]",doc_039_hypothyroidism_diagnosis_and_treatment.txt_chunk_1,doc_006_hypothyroidism.txt_chunk_1,doc_009_hypothyroidism.txt_chunk_1,doc_007_thyroid_diseases.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+48,Quels symptômes peuvent accompagner une migraine ?,"Une douleur pulsatile souvent unilatérale, des nausées ou vomissements et une sensibilité accrue à la lumière ou au son peuvent accompagner la migraine.",NINDS/NIH – Migraine,Moyen,"Les symptômes accompagnant une migraine peuvent inclure des nausées, des vomissements, une sensibilité accrue à la lumière (photophobie), au son (phonophobie) ou aux odeurs (osmophobie), des troubles visuels (comme des éclairs lumineux, des zigzags ou des points noirs), des vertiges, une vision floue, de la fatigue ou des difficultés de concentration. Ces symptômes varient selon les individus et le type de migraine (avec ou sans aura).","Une douleur pulsatile souvent unilatérale, des nausées ou vomissements et une sensibilité accrue à la lumière ou au son peuvent accompagner la migraine.
+
+CITATIONS: doc_040_migraine.txt_chunk_1",doc_040_migraine.txt_chunk_1,doc_013_flu_signs_and_symptoms.txt_chunk_1,doc_001.txt_chunk_1,doc_034_the_clinical_symptoms_of_parkinson_s_disease.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+49,Quels signes doivent faire suspecter un AVC ?,"Une faiblesse ou un engourdissement soudain d’un côté du visage ou du corps, des troubles soudains de la parole, de la vision, de l’équilibre ou un mal de tête brutal sévère.",NIH/NIA – Stroke signs,Moyen,"Les signes qui doivent faire suspecter un AVC (accident vasculaire cérébral) apparaissent **soudainement** et incluent principalement :  
+- **Déformation du visage** (exemple : sourire asymétrique, affaissement d’un côté de la bouche),  
+- **Faiblesse ou engourdissement soudain** d’un bras et/ou d’une jambe (souvent d’un seul côté du corps),  
+- **Troubles de l’élocution** (parole pâteuse, difficulté à parler ou à comprendre).  
+
+**Urgence absolue** : appeler immédiatement les secours (15 en France) dès l’apparition d’un de ces signes, car chaque minute compte pour limiter les lésions cérébrales. D’autres signes possibles (vision trouble, perte d’équilibre, céphalée intense brutale) renforcent la suspicion, mais les trois premiers constituent le critère clé (méthode FAST/VITE). Ne jamais attendre : un AVC est une urgence vitale.","Une faiblesse ou un engourdissement soudain d’un côté du visage ou du corps, des troubles soudains de la parole, de la vision, de l’équilibre ou un mal de tête brutal sévère.
+
+CITATIONS: doc_041_stroke_signs.txt_chunk_1",doc_041_stroke_signs.txt_chunk_1,doc_014_measles_symptoms_and_complications.txt_chunk_2,doc_029_measles_fact_sheet.txt_chunk_1,doc_027_hypertension_fact_sheet.txt_chunk_2,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.
+50,Quels symptômes sont fréquents dans l’insuffisance cardiaque ?,"Un essoufflement, une fatigue et une rétention de liquide avec œdèmes sont fréquents.",NHLBI/NIH – Heart Failure Symptoms,Moyen,"Les symptômes les plus fréquents de l’insuffisance cardiaque sont :
+
+- **Dyspnée** (essoufflement) à l’effort, puis au repos, souvent aggravée en position allongée (orthopnée) ou la nuit (dyspnée nocturne paroxystique).  
+- **Fatigue** et diminution de la tolérance à l’effort.  
+- **Œdèmes** périphériques (chevilles, jambes, parfois abdomen) liés à la rétention d’eau et de sel.  
+- **Prise de poids** rapide due à la rétention liquidienne.  
+- **Toux** sèche ou avec expectorations, parfois accompagnée de sibilants.  
+- **Palpitations** ou sensation de battements irréguliers.  
+- **Congestion hépatique** pouvant entraîner une sensation de plénitude ou de douleur dans l’hypochondre droit.  
+
+Ces signes résultent de l’incapacité du cœur à fournir un débit suffisant aux tissus et de l’accumulation de liquide dans la circulation pulmonaire et systémique. En présence de plusieurs de ces symptômes, une évaluation médicale urgente est recommandée.","Un essoufflement, une fatigue et une rétention de liquide avec œdèmes sont fréquents.
+
+CITATIONS: doc_042_heart_failure_symptoms.txt_chunk_1",doc_042_heart_failure_symptoms.txt_chunk_1,doc_001_diabetes_type_2.txt_chunk_2,doc_013_flu_signs_and_symptoms.txt_chunk_2,doc_027_hypertension_fact_sheet.txt_chunk_1,stepfun/step-3.5-flash:free,partially_correct,correct,valid,Réponses correctes.

@@ -1,0 +1,13 @@
+Titre: Cold Versus Flu
+Source: CDC – Cold Versus Flu
+URL: https://www.cdc.gov/flu/about/coldflu.html
+
+Résumé thématique
+Ce document de corpus est une fiche de référence structurée à partir des questions-réponses du jeu de données, adossée à la source institutionnelle indiquée ci-dessus. Il est destiné à un prototype RAG académique de petite taille.
+
+Points clés
+- Question de référence: Quelle est une différence générale entre un rhume et une grippe selon le CDC ?
+  Réponse de référence: La grippe donne en général des symptômes plus intenses, tandis qu’un rhume entraîne plus souvent un nez qui coule ou bouché et reste habituellement plus bénin.
+
+Mots-clés
+cold, différence, entre, grippe, générale, quelle, rhume, selon, versus
